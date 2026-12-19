@@ -18,15 +18,24 @@ package com.flxholle.quicktiles.abstract_tiles
 
 import android.graphics.drawable.Icon
 import android.service.quicksettings.Tile
+import android.util.Log
+import android.widget.Toast
 import androidx.annotation.CallSuper
+import com.flxholle.quicktiles.R
 
 abstract class SelectionTileService<T : Any> : BaseTileService() {
 
-    lateinit var value: T
+    companion object {
+        private const val TAG = "SelectionTileService"
+    }
+
+    override fun onTileAdded() {
+        super.onTileAdded()
+        refreshState()
+    }
 
     final override fun onStartListening() {
-        value = queryValue()
-        updateState()
+        refreshState()
     }
 
     @CallSuper
@@ -34,32 +43,70 @@ abstract class SelectionTileService<T : Any> : BaseTileService() {
         setNextValue()
     }
 
-    private fun setNextValue() {
+    protected fun refreshState() {
+        val current = safeQueryValue() ?: return
+        updateState(current)
+    }
+
+    protected fun setNextValue() {
+        val current = safeQueryValue() ?: return
         val valueList = getValueList()
-        val newIndex = ((valueList.indexOf(value) + 1) % valueList.size)
+        if (valueList.isEmpty()) return
+
+        val newIndex = (valueList.indexOf(current) + 1) % valueList.size
         val newValue = valueList[newIndex]
 
+        var resultingValue = current
         if (checkPermission()) {
-            if (saveValue(newValue)) {
-                value = newValue
+            if (safeSaveValue(newValue)) {
+                resultingValue = newValue
             }
         }
 
-        updateState()
+        updateState(resultingValue)
+    }
+
+    protected fun safeQueryValue(): T? {
+        return try {
+            queryValue()
+        } catch (e: Exception) {
+            Log.e(TAG, "queryValue failed in ${javaClass.simpleName}", e)
+            null
+        }
+    }
+
+    protected fun safeSaveValue(value: T): Boolean {
+        return try {
+            saveValue(value)
+        } catch (e: SecurityException) {
+            Log.w(TAG, "saveValue denied in ${javaClass.simpleName}", e)
+            if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) {
+                checkPermission()
+            } else {
+                toastOnMain(R.string.permission_required, Toast.LENGTH_LONG)
+            }
+            false
+        } catch (e: Exception) {
+            Log.e(TAG, "saveValue failed in ${javaClass.simpleName}", e)
+            toastOnMain(R.string.an_error_occurred, Toast.LENGTH_LONG)
+            false
+        }
     }
 
     open fun checkPermission(): Boolean {
         return true
     }
 
-    private fun updateState() {
-        qsTile.state = if (isActive(value)) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
-        if (updateLabel())
-            qsTile.label = getLabel(value)
-        if (updateIcon())
-            qsTile.icon = getIcon(value)
-
-        qsTile.updateTile()
+    protected fun updateState(value: T) {
+        val tile = qsTile ?: return
+        tile.state = if (isActive(value)) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
+        if (updateLabel()) {
+            tile.label = getLabel(value)
+        }
+        if (updateIcon()) {
+            tile.icon = getIcon(value)
+        }
+        tile.updateTile()
     }
 
     abstract fun isActive(value: T): Boolean

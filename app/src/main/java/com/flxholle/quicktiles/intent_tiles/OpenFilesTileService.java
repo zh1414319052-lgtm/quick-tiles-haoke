@@ -8,15 +8,14 @@ import android.service.quicksettings.Tile;
 import com.flxholle.quicktiles.R;
 import com.flxholle.quicktiles.abstract_tiles.IntentTileService;
 
-import java.io.File;
+import java.util.Locale;
 
 public class OpenFilesTileService extends IntentTileService {
 
     public String getAvailableInternalMemorySize() {
-        double availableSize = new File(getFilesDir().getAbsoluteFile().toString()).getFreeSpace();
-        double freeSpace = availableSize / (1000 * 1000 * 1000);
-        double freeSpaceRounded = ((int) Math.round(freeSpace * 100)) / 100d;
-        return freeSpaceRounded + " GB";
+        double availableBytes = getFilesDir().getUsableSpace();
+        double freeGb = availableBytes / 1_000_000_000.0;
+        return String.format(Locale.US, "%.2f GB", freeGb);
     }
 
     @Override
@@ -29,12 +28,17 @@ public class OpenFilesTileService extends IntentTileService {
     @Override
     public void onStartListening() {
         Tile tile = getQsTile();
+        if (tile == null) {
+            return;
+        }
+        String summary = getString(R.string.free_space) + ": " + getAvailableInternalMemorySize();
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             tile.setLabel(getString(R.string.open_files));
-            tile.setSubtitle(getString(R.string.free_space) + ": " + getAvailableInternalMemorySize());
+            tile.setSubtitle(summary);
         } else {
-            tile.setLabel(getString(R.string.free_space) + ": " + getAvailableInternalMemorySize());
+            tile.setLabel(summary);
         }
+        tile.setState(Tile.STATE_INACTIVE);
         tile.updateTile();
     }
 }

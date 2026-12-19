@@ -4,6 +4,7 @@ import android.graphics.drawable.Icon
 import android.provider.Settings
 import com.flxholle.quicktiles.R
 import com.flxholle.quicktiles.abstract_tiles.ModifySystemSettingsTileService
+import com.flxholle.quicktiles.utils.SharedPreferencesUtil
 import com.flxholle.quicktiles.utils.WriteSystemSettingsUtils
 
 class ScreenTimeoutTileService : ModifySystemSettingsTileService<Int>() {
@@ -20,7 +21,7 @@ class ScreenTimeoutTileService : ModifySystemSettingsTileService<Int>() {
     }
 
     override fun reset() {
-        saveValue(128)
+        saveValue(60000)
     }
 
     override fun saveValue(value: Int): Boolean {
@@ -28,7 +29,7 @@ class ScreenTimeoutTileService : ModifySystemSettingsTileService<Int>() {
     }
 
     override fun getValueList(): List<Int> {
-        return listOf(15000, 30000, 60000, 120000, 300000, 600000, 1800000, Int.MAX_VALUE)
+        return SharedPreferencesUtil.getScreenTimeoutPresets(this)
     }
 
     override fun getIcon(value: Int): Icon {

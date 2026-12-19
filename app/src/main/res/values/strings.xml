@@ -1,35 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">QuickTiles</string>
+    <string name="app_name">QuickTiles</string>
     <string name="app_icon_credit_link" translatable="false">https://www.flaticon.com/authors/nikita-golubev</string>
     <string name="open_source_libraries">Open source libraries</string>
     <string name="credits">Credits</string>
-    <string name="credits_description" translatable="false"><![CDATA[
-        App icon made by <a href="https://www.flaticon.com/authors/freepik" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon"> www.flaticon.com</a>
+    <string name="credits_description"><![CDATA[
+        App icon made by <a href="https://www.flaticon.com/authors/freepik" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>
         <br>
         Toggle-split-screen icon made by <a href="https://www.flaticon.com/authors/smashicons" title="Smashicons">Smashicons</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>
-        <br>
+        <br><br>
         Following projects were used:
         <ul>
             <li><a href="https://github.com/mustafa01ali/Dev-Tiles">Dev-Tiles</a> by Mustafa Ali under <a href="https://www.apache.org/licenses/LICENSE-2.0.txt">Apache License 2.0</a></li>
             <li><a href="https://github.com/adriangl/Dev-QuickSettings">Dev-QuickSettings</a> by Adrián García under <a href="https://www.apache.org/licenses/LICENSE-2.0.txt">Apache License 2.0</a></li>
             <li><a href="https://github.com/rascarlo/AdaptiveBrightnessTile">Adaptive Brightness Tile</a> by rascarlo under <a href="https://www.gnu.org/licenses/gpl-3.0.txt">GNU GPLv3</a></li>
-            <li><a href="https://github.com/rascarlo/PowerButtonTile">PowerButtonTile/a> by rascarlo under <a href="https://www.gnu.org/licenses/gpl-3.0.txt">GNU GPLv3</a></li>
+            <li><a href="https://github.com/rascarlo/PowerButtonTile">PowerButtonTile</a> by rascarlo under <a href="https://www.gnu.org/licenses/gpl-3.0.txt">GNU GPLv3</a></li>
             <li><a href="https://github.com/fei-ke/Greyscale">Greyscale</a> by fei-ke under <a href="https://www.apache.org/licenses/LICENSE-2.0.txt">Apache License 2.0</a></li>
+            <li><a href="https://github.com/RikkaApps/Shizuku-API">Shizuku API</a> by RikkaApps under <a href="https://www.apache.org/licenses/LICENSE-2.0.txt">Apache License 2.0</a></li>
         </ul>
 ]]></string>
 
-    <string name="permission_required">Permission Required!</string>
-    <string name="permission_required_description">To use this feature, a permission has to be granted. Copy the command below and execute it on a PC or use Root:\n\n%s\n</string>
-    <string name="permission_notification_policy_description">To use this feature, a permission has to be granted. Please open the settings and grant the \"Do Not Disturb access\" permission.</string>
-    <string name="permission_modify_system_settings_description">To use this feature, a permission has to be granted. Please open the settings and grant the \"Modifying system settings\" permission.</string>
-    <string name="permission_root_description">To use this feature, it is required to have a rooted phone and to grant root permissions to this app.</string>
+    <string name="about">About</string>
+    <string name="about_summary">Version %s</string>
+    <string name="about_description"><![CDATA[
+        <b>QuickTiles</b> %1$s<br><br>
+        Community-enhanced Haoke edition based on the open-source <b>QuickTiles</b> project by Felix Hollederer.<br><br>
+        License: <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL-3.0-or-later</a><br>
+        Upstream source: <a href="https://gitlab.com/flxholle/quick-tiles">gitlab.com/flxholle/quick-tiles</a><br>
+        Modified source: <a href="https://github.com/zh1414319052-lgtm/quick-tiles-haoke">github.com/zh1414319052-lgtm/quick-tiles-haoke</a><br>
+        Haoke Tools: <a href="https://haoke.org">haoke.org</a><br><br>
+        No ads, no analytics, no telemetry. Network permission is used solely for optional Ed25519-signed update metadata checks against haoke.org.
+    ]]></string>
+    <string name="close">Close</string>
+
+    <string name="searchpreference_search">Search tiles…</string>
+    <string name="searchpreference_clear">Clear</string>
+    <string name="searchpreference_more">More</string>
+    <string name="searchpreference_clear_history">Clear history</string>
+    <string name="searchpreference_no_results">No matching tiles</string>
+
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_required_description">To use this feature, a permission must be granted. Tap Shizuku or Root below, or copy and run the command on a computer via ADB:\n\n%s\n</string>
+    <string name="permission_notification_policy_description">To use this feature, a permission must be granted. Please open Settings and grant \"Do Not Disturb access\".</string>
+    <string name="permission_modify_system_settings_description">To use this feature, a permission must be granted. Please open Settings and grant \"Modify system settings\".</string>
+    <string name="permission_root_description">To use this feature, your device must be rooted and root access must be granted to this app.</string>
     <string name="settings">Settings</string>
     <string name="cancel">Cancel</string>
     <string name="ok">OK</string>
     <string name="copy_text">Copy</string>
-    <string name="copy_success">Copied Successful</string>
+    <string name="copy_success">Copied to clipboard</string>
     <string name="root">Root</string>
     <string name="root_failure">Root permission not granted!</string>
+    <string name="root_success">Permission granted via Root</string>
+    <string name="checking_root">Checking Root access…</string>
+    <string name="accessibility_not_bound">Accessibility service is not ready. Please toggle it off and on in Settings.</string>
+
+    <string name="tile_enabled_hint">Enabled \"%s\"</string>
+    <string name="add_to_quick_settings">Add to panel</string>
+    <string name="tile_already_added">Tile is already in Quick Settings</string>
+    <string name="tile_added_success">Added to Quick Settings</string>
+    <string name="tile_add_manual_hint">Open the Quick Settings editor to add \"%s\"</string>
 
     <string name="media_control">Media Control</string>
     <string name="play_pause">Play/Pause</string>
@@ -46,7 +76,7 @@
     <string name="wireless_usb_debugging">Wireless USB Debugging</string>
     <string name="keep_screen_on">Keep Screen On</string>
     <string name="demo_mode">Demo Mode</string>
-    <string name="heads_up">Heads-up</string>
+    <string name="heads_up">Heads-up Notifications</string>
     <string name="animator_duration">Animator Duration Scale</string>
     <string name="animator_off">Animation Off</string>
     <string name="animator_scale_0_5x">Animation Scale 0.5x</string>
@@ -79,6 +109,8 @@
     <string name="no_app_found">No matching app installed!</string>
     <string name="counter">Counter</string>
     <string name="reset_counter">Reset Counter</string>
+    <string name="counter_current_value">Current count: %d</string>
+    <string name="counter_reset_done">Counter reset to 0</string>
     <string name="screen_timeout">Screen Timeout</string>
     <string name="infinite">Infinite</string>
     <string name="seconds">Seconds</string>
@@ -118,20 +150,159 @@
     <string name="split_screen">Split Screen</string>
 
     <string name="select_an_app">Select an app</string>
-    <string name="system_apps_are_excluded">System apps are excluded</string>
+    <string name="system_apps_are_excluded">Only apps with a launcher icon are shown</string>
+    <string name="search_apps_hint">Search apps…</string>
+    <string name="loading_apps">Loading apps…</string>
+    <string name="no_apps_matching">No matching apps</string>
 
     <string name="an_error_occurred">An error occurred</string>
     <string name="unable_to_get_ip_address">Unable to get local IP address</string>
-    <string name="permission_accessibility_service_description">To use this feature, a permission has to be granted. Please open the settings and select %s as \"Accessibility Service\".</string>
-    <string name="accessibility_service_description">This service is required for some tiles in order to work.</string>
+    <string name="permission_accessibility_service_description">To use this feature, a permission must be granted. Please open Settings and enable %s under \"Accessibility\".</string>
+    <string name="accessibility_service_description">Only used to run global actions (such as lock screen, screenshot, power menu, and split screen) when you tap a tile.</string>
     <string name="lock_screen">Lock Screen</string>
     <string name="screenshot">Screenshot</string>
     <string name="power_menu">Power Menu</string>
 
     <string name="pref_keep_screen_on_mode_ac_adapter">When connected to an AC adapter</string>
-    <string name="pref_keep_screen_on_mode_usb_port">When connected to an USB port</string>
-    <string name="pref_keep_screen_on_mode_wireless">When connected to a wireless source</string>
+    <string name="pref_keep_screen_on_mode_usb_port">When connected to a USB port</string>
+    <string name="pref_keep_screen_on_mode_wireless">When connected to a wireless charger</string>
     <string name="pref_keep_screen_on_mode_any">When connected to any power source</string>
 
     <string name="set_custom_app_name">Set a custom name</string>
+    <string name="change_app">Change app</string>
+    <string name="select_tile_icon">Tile icon</string>
+    <string name="custom_app_configured_summary">Long-press the tile in Quick Settings to edit</string>
+
+    <string name="icon_default">Default</string>
+    <string name="icon_scan">Scan</string>
+    <string name="icon_pay">Payment</string>
+    <string name="icon_chat">Chat</string>
+    <string name="icon_music">Music</string>
+    <string name="icon_camera">Camera</string>
+    <string name="icon_note">Note</string>
+    <string name="icon_browser">Browser</string>
+    <string name="icon_map">Map</string>
+    <string name="icon_star">Star</string>
+    <string name="icon_ai">AI</string>
+    <string name="icon_app">Apps</string>
+
+    <string name="filter_enabled_off">Enabled (%d)</string>
+    <string name="filter_enabled_on">Enabled only (%d)</string>
+    <string name="empty_enabled_tiles">No tiles enabled yet</string>
+    <string name="empty_enabled_tiles_summary">Tap the filter chip in the top bar to show all tiles.</string>
+
+    <string name="input_method_picker">Input Method Picker</string>
+    <string name="ring_vibrate">Ring / Vibrate</string>
+    <string name="ringer_mode_cycle">Ring / Vibrate / Silent</string>
+    <string name="color_inversion">Color Inversion</string>
+    <string name="always_on_display">Always-On Display</string>
+    <string name="always_on_display_hint">Availability depends on your device and ROM</string>
+    <string name="black_screen">Black Screen Overlay</string>
+    <string name="black_screen_exit_hint">Double-tap or swipe up to exit</string>
+    <string name="permission_overlay_description">To display the pure-black screen overlay, please allow \"Display over other apps\" in Settings.</string>
+
+    <string name="screen_timeout_presets">Timeout Cycle Values</string>
+    <string name="brightness_presets">Brightness Cycle Values</string>
+    <string name="select_at_least_two">Select at least 2 values</string>
+    <string name="timeout_15s">15s</string>
+    <string name="timeout_30s">30s</string>
+    <string name="timeout_1m">1 min</string>
+    <string name="timeout_2m">2 min</string>
+    <string name="timeout_5m">5 min</string>
+    <string name="timeout_10m">10 min</string>
+    <string name="timeout_30m">30 min</string>
+    <string name="brightness_min">Min</string>
+    <string name="brightness_25">25%</string>
+    <string name="brightness_50">50%</string>
+    <string name="brightness_75">75%</string>
+    <string name="brightness_max">Max</string>
+
+    <string name="screenshot_delay_title">Screenshot Collapse Delay</string>
+    <string name="screenshot_delay_0">Instant (0 ms)</string>
+    <string name="screenshot_delay_250">250 ms</string>
+    <string name="screenshot_delay_400">400 ms (Recommended)</string>
+    <string name="screenshot_delay_700">700 ms</string>
+    <string name="screenshot_delay_1000">1000 ms</string>
+
+    <string name="counter_two">Counter 2</string>
+    <string name="counter_three">Counter 3</string>
+    <string name="manage_counter_1">Manage Counter 1</string>
+    <string name="manage_counter_2">Manage Counter 2</string>
+    <string name="manage_counter_3">Manage Counter 3</string>
+    <string name="counter_summary_format">%1$s · Count: %2$d · Step: +%3$d</string>
+    <string name="counter_name_label">Label</string>
+    <string name="counter_step_label">Step</string>
+    <string name="counter_reset">Reset</string>
+    <string name="counter_save">Save</string>
+    <string name="counter_saved">Counter updated</string>
+
+    <string name="perm_status_granted">Granted</string>
+    <string name="perm_status_missing">Not granted</string>
+    <string name="perm_summary_modify_settings">Requires Modify System Settings · %s</string>
+    <string name="perm_summary_dnd">Requires Do Not Disturb Access · %s</string>
+    <string name="perm_summary_accessibility">Requires Accessibility Service · %s</string>
+    <string name="perm_summary_overlay">Requires Display Over Other Apps · %s</string>
+    <string name="perm_summary_secure_settings">Requires ADB / Shizuku / Root · %s</string>
+    <string name="perm_summary_secure_dump">Requires ADB / Shizuku / Root (with DUMP) · %s</string>
+    <string name="perm_summary_secure_modify">Requires Modify Settings + ADB / Shizuku / Root · %s</string>
+    <string name="perm_summary_root">Requires Root access</string>
+
+    <string name="tools_and_backup">Authorization &amp; Backup</string>
+    <string name="shizuku_authorization">Shizuku One-Tap Grant</string>
+    <string name="shizuku_grant">Grant via Shizuku</string>
+    <string name="shizuku_not_running">Shizuku is not running. Start Shizuku first and try again.</string>
+    <string name="shizuku_grant_success">Permissions granted via Shizuku</string>
+    <string name="shizuku_grant_failure">Shizuku authorization failed or denied</string>
+    <string name="shizuku_status_not_running">Shizuku not running</string>
+    <string name="shizuku_status_unauthorized">Shizuku running (tap to authorize)</string>
+    <string name="shizuku_status_ready">Shizuku ready</string>
+    <string name="shizuku_status_summary">%1$s · Secure Settings: %2$s · DUMP: %3$s</string>
+
+    <string name="backup_config">Export Config (JSON)</string>
+    <string name="backup_config_summary">Save enabled tiles, custom apps, presets and counters locally</string>
+    <string name="restore_config">Import Config (JSON)</string>
+    <string name="restore_config_summary">Restore settings from a local backup file</string>
+    <string name="backup_success">Configuration exported</string>
+    <string name="backup_failed">Export failed: %s</string>
+    <string name="restore_success">Restored %1$d items (%2$d tiles enabled)</string>
+    <string name="restore_success_with_skips">Restored %1$d items (%2$d enabled, %3$d skipped pending permission, %4$d unsupported)</string>
+    <string name="restore_failed">Import failed: %s</string>
+
+    <string name="cat_all">All</string>
+    <string name="backup_short">Backup</string>
+    <string name="configure_tile">Configure tile</string>
+    <string name="tools_hub_title">Authorization, Backup &amp; About</string>
+    <string name="haoke_tools_site">Haoke Tools</string>
+    <string name="haoke_tools_site_summary">Visit haoke.org for more community-optimized tools</string>
+    <string name="search_tiles_count">Search %d tiles…</string>
+    <string name="empty_search_tiles">No matching tiles</string>
+    <string name="empty_search_tiles_summary">Try another keyword or clear the search filter.</string>
+    <string name="subtitle_presets_count">%d presets</string>
+    <string name="subtitle_delay_ms">Delay %dms</string>
+    <string name="subtitle_perm_granted_short">%s · Granted</string>
+    <string name="subtitle_perm_missing_short">Needs %s</string>
+    <string name="subtitle_perm_modify_short">Modify Settings</string>
+    <string name="subtitle_perm_dnd_short">Do Not Disturb</string>
+    <string name="subtitle_perm_acc_short">Accessibility</string>
+    <string name="subtitle_perm_overlay_short">Overlay</string>
+    <string name="subtitle_perm_secure_short">Shizuku / ADB</string>
+    <string name="subtitle_perm_root_short">Root required</string>
+    <string name="subtitle_counter_short">%1$s · %2$d</string>
+    <string name="shizuku_banner_ready">Shizuku Ready · Secure / DUMP granted</string>
+    <string name="shizuku_banner_ready_partial">Shizuku Ready · Tap to grant Secure / DUMP</string>
+    <string name="shizuku_banner_unauthorized">Shizuku running · Tap to authorize</string>
+    <string name="shizuku_banner_not_running">Shizuku not running · Tap for help</string>
+    <string name="check_haoke_updates">Check for Haoke updates</string>
+    <string name="check_haoke_updates_summary">Current version %s · Ed25519 signed check</string>
+    <string name="checking_updates">Checking for updates…</string>
+    <string name="update_dialog_title">Update Available</string>
+    <string name="update_dialog_version">Version %1$s (%2$s)</string>
+    <string name="update_action_download">Open Release Page</string>
+    <string name="update_action_later">Later (24h)</string>
+    <string name="update_action_ignore">Ignore</string>
+    <string name="update_up_to_date">You are already on the latest version.</string>
+    <string name="update_channel_not_ready">The online update channel is not published yet. Please try again later.</string>
+    <string name="update_incompatible">A newer version exists (%s), but it is incompatible with this device.</string>
+    <string name="update_check_failed">Update check failed (%s). Please try again later.</string>
+    <string name="error_open_browser">No browser app found to open this link.</string>
 </resources>

@@ -64,9 +64,9 @@ class KeepScreenOnTileService : WriteSecureSettingsTileService<Int>() {
                 && GrantPermissionDialogs.hasWriteSecureSettingsPermission(this))
             return true
         else if (!GrantPermissionDialogs.hasModifySystemSettingsPermission(this))
-            showDialog(GrantPermissionDialogs.getModifySystemSettingsDialog(this))
+            showDialogSafely(GrantPermissionDialogs.getModifySystemSettingsDialog(this))
         else
-            showDialog(GrantPermissionDialogs.getWriteSecureSettingsDialog(this))
+            showDialogSafely(GrantPermissionDialogs.getWriteSecureSettingsDialog(this))
         return false
     }
 

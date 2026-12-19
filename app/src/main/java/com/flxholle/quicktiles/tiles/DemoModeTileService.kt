@@ -50,15 +50,17 @@ class DemoModeTileService : WriteSecureSettingsTileService<Int>() {
     }
 
     override fun checkPermission(): Boolean {
-        if (GrantPermissionDialogs.hasDumpPermission(this)
-                && GrantPermissionDialogs.hasWriteSecureSettingsPermission(this))
+        val hasDump = GrantPermissionDialogs.hasDumpPermission(this)
+        val hasWriteSecure = GrantPermissionDialogs.hasWriteSecureSettingsPermission(this)
+        if (hasDump && hasWriteSecure) {
             return true
-        else if (!GrantPermissionDialogs.hasDumpPermission(this))
-            showDialog(GrantPermissionDialogs.getDumpDialog(this))
-        else if (!GrantPermissionDialogs.hasWriteSecureSettingsPermission(this))
-            showDialog(GrantPermissionDialogs.getWriteSecureSettingsDialog(this))
-        else
-            showDialog(GrantPermissionDialogs.getWriteSecureSettingsAndDumpDialog(this))
+        } else if (!hasDump && !hasWriteSecure) {
+            showDialogSafely(GrantPermissionDialogs.getWriteSecureSettingsAndDumpDialog(this))
+        } else if (!hasDump) {
+            showDialogSafely(GrantPermissionDialogs.getDumpDialog(this))
+        } else {
+            showDialogSafely(GrantPermissionDialogs.getWriteSecureSettingsDialog(this))
+        }
         return false
     }
 

@@ -44,10 +44,12 @@ class SilenceLoudSwitchTileService : NotificationPolicyTileService<Int>() {
         val notificationManager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         val audioManager = getSystemService(AUDIO_SERVICE) as AudioManager
 
-        if (value == TOTAL_SILENCE)
+        if (value == TOTAL_SILENCE) {
             notificationManager.setInterruptionFilter(DND_TOTAL_SILENCE)
-        else
+        } else {
+            notificationManager.setInterruptionFilter(NONE)
             audioManager.ringerMode = AM_NORMAL_MODE
+        }
         return true
     }
 

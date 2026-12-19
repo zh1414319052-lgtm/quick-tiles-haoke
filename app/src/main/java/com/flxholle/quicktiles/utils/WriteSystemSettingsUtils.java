@@ -28,4 +28,12 @@ public class WriteSystemSettingsUtils {
     public static boolean setIntToSystemSettings(ContentResolver contentResolver, String key, int value) {
         return Settings.System.putInt(contentResolver, key, value);
     }
+
+    public static int getIntFromSecureSettings(ContentResolver contentResolver, String key, int defaultValue) {
+        return Settings.Secure.getInt(contentResolver, key, defaultValue);
+    }
+
+    public static boolean setIntToSecureSettings(ContentResolver contentResolver, String key, int value) {
+        return Settings.Secure.putInt(contentResolver, key, value);
+    }
 }

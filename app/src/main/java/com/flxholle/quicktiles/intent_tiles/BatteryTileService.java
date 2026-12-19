@@ -15,10 +15,18 @@ public class BatteryTileService extends IntentTileService {
 
     @Override
     public void onStartListening() {
-        BatteryManager bm = (BatteryManager) getSystemService(BATTERY_SERVICE);
-        int batLevel = bm.getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY);
         Tile tile = getQsTile();
-        tile.setLabel(batLevel + " %");
+        if (tile == null) {
+            return;
+        }
+        BatteryManager bm = (BatteryManager) getSystemService(BATTERY_SERVICE);
+        if (bm != null) {
+            int batLevel = bm.getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY);
+            if (batLevel >= 0 && batLevel <= 100) {
+                tile.setLabel(batLevel + " %");
+            }
+        }
+        tile.setState(Tile.STATE_INACTIVE);
         tile.updateTile();
     }
 }

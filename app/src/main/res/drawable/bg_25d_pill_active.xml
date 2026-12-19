@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft ambient cobalt shadow -->
+    <item android:top="3dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="21dp" />
+            <solid android:color="@color/cobalt_shadow" />
+        </shape>
+    </item>
+    <!-- Physical lower bevel lip -->
+    <item android:bottom="1dp" android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <solid android:color="@color/cobalt_lip" />
+        </shape>
+    </item>
+    <!-- Outer top specular rim -->
+    <item android:bottom="3.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/cobalt_rim_top"
+                android:endColor="@color/cobalt_rim_bot" />
+        </shape>
+    </item>
+    <!-- Main luminous cobalt face -->
+    <item android:bottom="5dp" android:left="1.2dp" android:right="1.2dp" android:top="1.3dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="18.8dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/cobalt_top"
+                android:centerColor="@color/cobalt_mid"
+                android:endColor="@color/cobalt_bot" />
+        </shape>
+    </item>
+</layer-list>

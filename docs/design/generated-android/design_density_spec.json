@@ -1,0 +1,308 @@
+{
+  "schema": "haoke-android-density-spec-v1",
+  "project": "快捷设置磁贴（风格 A · 2.5D 版）",
+  "revision": 1,
+  "targetLogicalWidthDp": 360,
+  "targetLogicalHeightDp": 640,
+  "calibrationRule": "In attachBaseContext(): when shortSidePx >= 480, set densityDpi = Math.round(shortSidePx * 160f / 360.0f) and clamp fontScale in [0.95f, 1.15f].",
+  "backdropBlurNodes": [],
+  "shadowNodes": [
+    {
+      "board": "home",
+      "id": "filter_pill",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B1A"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tools_btn",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B1A"
+      }
+    },
+    {
+      "board": "home",
+      "id": "chip_all",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 3.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#0F172A30"
+      }
+    },
+    {
+      "board": "home",
+      "id": "chip_util",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 5.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "home",
+      "id": "chip_media",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 5.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "home",
+      "id": "chip_apps",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 5.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "home",
+      "id": "shizuku_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 3.0,
+        "blur": 8.0,
+        "spread": 0.0,
+        "color": "#16A34A18"
+      }
+    },
+    {
+      "board": "home",
+      "id": "backup_btn",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 4.0,
+        "spread": 0.0,
+        "color": "#16A34A22"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tile_timeout_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 5.0,
+        "blur": 12.0,
+        "spread": 0.0,
+        "color": "#2457F544"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tile_shot_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 5.0,
+        "blur": 12.0,
+        "spread": 0.0,
+        "color": "#2457F544"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tile_black_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 5.0,
+        "blur": 12.0,
+        "spread": 0.0,
+        "color": "#2457F544"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tile_vol_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 5.0,
+        "blur": 12.0,
+        "spread": 0.0,
+        "color": "#2457F544"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tile_ring_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 4.0,
+        "blur": 10.0,
+        "spread": 0.0,
+        "color": "#1E293B1A"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tile_ime_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 4.0,
+        "blur": 10.0,
+        "spread": 0.0,
+        "color": "#1E293B1A"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tile_invert_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 5.0,
+        "blur": 12.0,
+        "spread": 0.0,
+        "color": "#2457F544"
+      }
+    },
+    {
+      "board": "home",
+      "id": "tile_counter_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 5.0,
+        "blur": 12.0,
+        "spread": 0.0,
+        "color": "#2457F544"
+      }
+    },
+    {
+      "board": "home",
+      "id": "snack_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 8.0,
+        "blur": 18.0,
+        "spread": 0.0,
+        "color": "#0F172A55"
+      }
+    },
+    {
+      "board": "home",
+      "id": "snack_cta",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 3.0,
+        "blur": 8.0,
+        "spread": 0.0,
+        "color": "#2457F566"
+      }
+    },
+    {
+      "board": "tools_sheet",
+      "id": "sheet_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": -6.0,
+        "blur": 20.0,
+        "spread": 0.0,
+        "color": "#0F172A33"
+      }
+    },
+    {
+      "board": "tools_sheet",
+      "id": "row_shizuku_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "tools_sheet",
+      "id": "row_export_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "tools_sheet",
+      "id": "row_import_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "tools_sheet",
+      "id": "row_update_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "tools_sheet",
+      "id": "row_site_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "tools_sheet",
+      "id": "row_about_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "tools_sheet",
+      "id": "row_credits_bg",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 2.0,
+        "blur": 6.0,
+        "spread": 0.0,
+        "color": "#1E293B14"
+      }
+    },
+    {
+      "board": "dialog_counter",
+      "id": "dlg_card",
+      "shadow": {
+        "dx": 0.0,
+        "dy": 10.0,
+        "blur": 24.0,
+        "spread": 0.0,
+        "color": "#0F172A40"
+      }
+    }
+  ]
+}

@@ -11,6 +11,7 @@ public class PreviousSongTileService extends BaseTileService {
     @Override
     public void onClick() {
         AudioManager am = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
+        if (am == null) return;
         KeyEvent downEvent = new KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PREVIOUS);
         am.dispatchMediaKeyEvent(downEvent);
 

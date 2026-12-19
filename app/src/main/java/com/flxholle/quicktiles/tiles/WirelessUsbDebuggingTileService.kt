@@ -23,12 +23,14 @@ import android.provider.Settings
 import android.widget.Toast
 import com.flxholle.quicktiles.R
 import com.flxholle.quicktiles.abstract_tiles.RootTileService
+import com.flxholle.quicktiles.utils.GrantPermissionDialogs
 import com.flxholle.quicktiles.utils.WriteSystemSettingsUtils
 import java.io.DataOutputStream
 import java.math.BigInteger
 import java.net.InetAddress
 import java.net.UnknownHostException
 import java.nio.ByteOrder
+import java.util.concurrent.TimeUnit
 
 
 class WirelessUsbDebuggingTileService : RootTileService<Int>() {
@@ -65,22 +67,24 @@ class WirelessUsbDebuggingTileService : RootTileService<Int>() {
         val adbCommand = if(!adbEnabled && finalAdbdState) "settings put global adb_enabled 1" else ""
         val adbdCommand = "stop adbd" + if(finalAdbdState) " && start adbd" else ""
         var retVal: Boolean
+        var su: Process? = null
         try {
-            val su = Runtime.getRuntime().exec("su")
-            val os = DataOutputStream(su.outputStream)
-            os.writeBytes(portCommand + "\n")
-            os.writeBytes(adbCommand + "\n")
-            os.writeBytes(adbdCommand + "\n")
-            os.writeBytes("exit\n")
-            os.flush()
-            os.close()
-            retVal = su.waitFor() != 255
-            su.destroy()
-        }
-        catch (e : Exception) {
-            Toast.makeText(applicationContext, R.string.root_failure, Toast.LENGTH_SHORT).show()
-            e.printStackTrace()
+            su = Runtime.getRuntime().exec("su")
+            DataOutputStream(su.outputStream).use { os ->
+                os.writeBytes(portCommand + "\n")
+                if (adbCommand.isNotEmpty()) {
+                    os.writeBytes(adbCommand + "\n")
+                }
+                os.writeBytes(adbdCommand + "\n")
+                os.writeBytes("exit\n")
+                os.flush()
+            }
+            retVal = GrantPermissionDialogs.waitForProcess(su, 10) && su.exitValue() != 255
+        } catch (e: Exception) {
+            toastOnMain(R.string.root_failure, Toast.LENGTH_SHORT)
             retVal = false
+        } finally {
+            su?.destroy()
         }
         return retVal
     }

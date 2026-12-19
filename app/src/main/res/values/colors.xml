@@ -1,6 +1,76 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#6200EE</color>
-    <color name="colorPrimaryDark">#3700B3</color>
-    <color name="colorAccent">#03DAC5</color>
+    <color name="colorPrimary">#2457F5</color>
+    <color name="colorPrimaryDark">#1941C8</color>
+    <color name="colorAccent">#2457F5</color>
+
+    <color name="surface_canvas">#EEF0F5</color>
+    <color name="surface_ceramic_top">#FFFFFF</color>
+    <color name="surface_ceramic_bot">#F0F3F9</color>
+    <color name="surface_ceramic_rim_top">#FFFFFF</color>
+    <color name="surface_ceramic_rim_bot">#C8D1E2</color>
+    <color name="surface_ceramic_shadow">#1F1E293B</color>
+    <color name="surface_ceramic_lip">#CBD3E3</color>
+
+    <color name="trough_top">#DDE3EE</color>
+    <color name="trough_mid">#ECEFF5</color>
+    <color name="trough_bot">#F8FAFD</color>
+    <color name="trough_stroke_top">#C3CCDE</color>
+    <color name="trough_stroke_bot">#FFFFFF</color>
+
+    <color name="cobalt_top">#4282FF</color>
+    <color name="cobalt_mid">#2457F5</color>
+    <color name="cobalt_bot">#1941C8</color>
+    <color name="cobalt_rim_top">#88B3FF</color>
+    <color name="cobalt_rim_bot">#12329E</color>
+    <color name="cobalt_lip">#1435A6</color>
+    <color name="cobalt_shadow">#3A2457F5</color>
+
+    <color name="chip_active_top">#2D3445</color>
+    <color name="chip_active_bot">#151923</color>
+    <color name="chip_active_rim_top">#546078</color>
+    <color name="chip_active_lip">#0D1017</color>
+    <color name="chip_active_text">#FFFFFF</color>
+
+    <color name="mint_top">#ECF9F2</color>
+    <color name="mint_bot">#DDF1E6</color>
+    <color name="mint_rim_top">#FFFFFF</color>
+    <color name="mint_rim_bot">#B8E2CA</color>
+    <color name="mint_shadow">#1A16A34A</color>
+    <color name="mint_text">#1A3327</color>
+    <color name="mint_btn_top">#F7FEFA</color>
+    <color name="mint_btn_bot">#DCF2E6</color>
+    <color name="mint_btn_stroke">#AEDDC2</color>
+    <color name="mint_btn_text">#166534</color>
+    <color name="emerald_ready">#16A34A</color>
+
+    <color name="text_primary">#141923</color>
+    <color name="text_secondary">#647084</color>
+    <color name="text_on_cobalt">#FFFFFF</color>
+    <color name="text_on_cobalt_sub">#DCE8FF</color>
+    <color name="icon_on_cobalt">#FFFFFF</color>
+    <color name="icon_on_ceramic">#4B5568</color>
+    <color name="icon_bg_on_cobalt">#29FFFFFF</color>
+    <color name="icon_bg_on_ceramic">#16647084</color>
+    <color name="amber_warn">#EA8C16</color>
+    <color name="amber_warn_light">#F5B041</color>
+
+    <color name="banner_background">#1F2633</color>
+    <color name="banner_top">#293142</color>
+    <color name="banner_bot">#181D28</color>
+    <color name="banner_stroke">#47536A</color>
+    <color name="banner_text">#F8FAFC</color>
+    <color name="banner_action">#3B7BFF</color>
+    <color name="banner_close">#CBD5E1</color>
+
+    <color name="dialog_top">#FCFDFE</color>
+    <color name="dialog_bot">#ECEFF6</color>
+    <color name="dialog_stroke">#D1D9E6</color>
+    <color name="dialog_divider">#DCE2EE</color>
+    <color name="dialog_scrim">#730F172A</color>
+    <color name="handle_bar">#94A3B8</color>
+    <color name="count_badge_bg">#E6EAF2</color>
+    <color name="count_badge_stroke">#CFD6E4</color>
+    <color name="toolbar_surface">#EEF0F5</color>
+    <color name="toolbar_title_color">#141923</color>
 </resources>

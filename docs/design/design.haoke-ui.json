@@ -1,0 +1,2826 @@
+{
+  "format": "haoke-ui-design",
+  "version": 1,
+  "id": "quicktiles-style-a-25d",
+  "name": "快捷设置磁贴（风格 A · 2.5D 版）",
+  "revision": 1,
+  "tokens": {
+    "bg_canvas": "#EEF0F5FF",
+    "surface_canvas_dark": "#11151EFF",
+    "text_primary": "#141923FF",
+    "text_secondary": "#647084FF",
+    "accent_cobalt": "#2457F5FF",
+    "cobalt_top": "#3D7EFFFF",
+    "cobalt_mid": "#2457F5FF",
+    "cobalt_bot": "#1941C8FF",
+    "ceramic_top": "#FFFFFFFF",
+    "ceramic_bot": "#F0F3F9FF",
+    "mint_top": "#ECF9F2FF",
+    "mint_bot": "#DFF3E8FF",
+    "emerald_ready": "#16A34AFF",
+    "amber_warn": "#EA8C16FF",
+    "snack_top": "#283042FF",
+    "snack_bot": "#181D28FF"
+  },
+  "components": {},
+  "boards": [
+    {
+      "id": "home",
+      "name": "首页 · 2.5D 磁贴网格",
+      "width": 360,
+      "height": 640,
+      "background": "$bg_canvas",
+      "unit": "dp",
+      "scale": 1,
+      "state": "style_a_25d",
+      "children": [
+        {
+          "id": "sb_time",
+          "type": "text",
+          "x": 20,
+          "y": 10,
+          "width": 44,
+          "height": 18,
+          "text": "9:41",
+          "fontSize": 12.5,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "sb_right",
+          "type": "text",
+          "x": 268,
+          "y": 10,
+          "width": 74,
+          "height": 18,
+          "text": "5G  100%",
+          "fontSize": 10.5,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "right",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "app_title",
+          "type": "text",
+          "x": 14,
+          "y": 52,
+          "width": 124,
+          "height": 30,
+          "text": "快捷设置磁贴",
+          "fontSize": 19,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "count_badge",
+          "type": "rect",
+          "x": 136,
+          "y": 56,
+          "width": 48,
+          "height": 22,
+          "radius": 11,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#E8ECF4FF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#F5F7FCFF"
+              }
+            ]
+          },
+          "stroke": "#CFD6E4FF",
+          "strokeWidth": 1,
+          "code": "bg_25d_count_badge"
+        },
+        {
+          "id": "count_text",
+          "type": "text",
+          "x": 136,
+          "y": 56,
+          "width": 48,
+          "height": 22,
+          "text": "12/68",
+          "fontSize": 11,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_secondary",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "filter_pill",
+          "type": "rect",
+          "x": 228,
+          "y": 52,
+          "width": 76,
+          "height": 30,
+          "radius": 15,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "strokeGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#FFFFFFFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#C6CEDEFF"
+              }
+            ]
+          },
+          "strokeWidth": 1.2,
+          "shadow": {
+            "dx": 0,
+            "dy": 2,
+            "blur": 6,
+            "spread": 0,
+            "color": "#1E293B1A"
+          },
+          "code": "bg_25d_header_pill"
+        },
+        {
+          "id": "filter_text",
+          "type": "text",
+          "x": 228,
+          "y": 52,
+          "width": 76,
+          "height": 30,
+          "text": "已启用 (12)",
+          "fontSize": 11.5,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "tools_btn",
+          "type": "rect",
+          "x": 312,
+          "y": 51,
+          "width": 32,
+          "height": 32,
+          "radius": 16,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "strokeGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#FFFFFFFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#C6CEDEFF"
+              }
+            ]
+          },
+          "strokeWidth": 1.2,
+          "shadow": {
+            "dx": 0,
+            "dy": 2,
+            "blur": 6,
+            "spread": 0,
+            "color": "#1E293B1A"
+          },
+          "code": "bg_25d_circle_btn"
+        },
+        {
+          "id": "tools_glyph",
+          "type": "path",
+          "x": 320,
+          "y": 59,
+          "width": 16,
+          "height": 16,
+          "d": "M3 13 L11 5 M5 3 L13 11 M10 2 A3 3 0 0 1 14 6 M2 10 A3 3 0 0 0 6 14",
+          "fill": "transparent",
+          "stroke": "$text_secondary",
+          "strokeWidth": 1.6
+        },
+        {
+          "id": "search_bg",
+          "type": "rect",
+          "x": 14,
+          "y": 96,
+          "width": 332,
+          "height": 42,
+          "radius": 21,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#E0E5EEFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#F7F9FCFF"
+              }
+            ]
+          },
+          "strokeGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#C5CDDFFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#FFFFFFFF"
+              }
+            ]
+          },
+          "strokeWidth": 1.2,
+          "code": "bg_25d_search_trough"
+        },
+        {
+          "id": "search_hint",
+          "type": "text",
+          "x": 44,
+          "y": 96,
+          "width": 260,
+          "height": 42,
+          "text": "搜索 68 个磁贴…",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_secondary",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "search_icon",
+          "type": "path",
+          "x": 24,
+          "y": 109,
+          "width": 16,
+          "height": 16,
+          "d": "M7 1 A6 6 0 1 0 7 13 A6 6 0 1 0 7 1 M11.5 11.5 L15 15",
+          "fill": "transparent",
+          "stroke": "$text_secondary",
+          "strokeWidth": 1.8
+        },
+        {
+          "id": "chip_all",
+          "type": "rect",
+          "x": 14,
+          "y": 150,
+          "width": 52,
+          "height": 30,
+          "radius": 15,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#2B3242FF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#141821FF"
+              }
+            ]
+          },
+          "strokeGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#4A5568FF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#0E1117FF"
+              }
+            ]
+          },
+          "strokeWidth": 1,
+          "shadow": {
+            "dx": 0,
+            "dy": 3,
+            "blur": 6,
+            "spread": 0,
+            "color": "#0F172A30"
+          },
+          "code": "bg_25d_chip_selected"
+        },
+        {
+          "id": "chip_all_t",
+          "type": "text",
+          "x": 14,
+          "y": 150,
+          "width": 52,
+          "height": 30,
+          "text": "全部",
+          "fontSize": 12.5,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "#FFFFFFFF",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "chip_util",
+          "type": "rect",
+          "x": 73,
+          "y": 150,
+          "width": 74,
+          "height": 30,
+          "radius": 15,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "stroke": "#D0D7E5FF",
+          "strokeWidth": 1,
+          "shadow": {
+            "dx": 0,
+            "dy": 2,
+            "blur": 5,
+            "spread": 0,
+            "color": "#1E293B14"
+          },
+          "code": "bg_25d_chip_unselected"
+        },
+        {
+          "id": "chip_util_t",
+          "type": "text",
+          "x": 73,
+          "y": 150,
+          "width": 74,
+          "height": 30,
+          "text": "系统工具",
+          "fontSize": 12.5,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "chip_media",
+          "type": "rect",
+          "x": 154,
+          "y": 150,
+          "width": 74,
+          "height": 30,
+          "radius": 15,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "stroke": "#D0D7E5FF",
+          "strokeWidth": 1,
+          "shadow": {
+            "dx": 0,
+            "dy": 2,
+            "blur": 5,
+            "spread": 0,
+            "color": "#1E293B14"
+          }
+        },
+        {
+          "id": "chip_media_t",
+          "type": "text",
+          "x": 154,
+          "y": 150,
+          "width": 74,
+          "height": 30,
+          "text": "媒体控制",
+          "fontSize": 12.5,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "chip_apps",
+          "type": "rect",
+          "x": 235,
+          "y": 150,
+          "width": 74,
+          "height": 30,
+          "radius": 15,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "stroke": "#D0D7E5FF",
+          "strokeWidth": 1,
+          "shadow": {
+            "dx": 0,
+            "dy": 2,
+            "blur": 5,
+            "spread": 0,
+            "color": "#1E293B14"
+          }
+        },
+        {
+          "id": "chip_apps_t",
+          "type": "text",
+          "x": 235,
+          "y": 150,
+          "width": 74,
+          "height": 30,
+          "text": "打开应用",
+          "fontSize": 12.5,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "chip_dev",
+          "type": "rect",
+          "x": 316,
+          "y": 150,
+          "width": 44,
+          "height": 30,
+          "radius": 15,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "stroke": "#D0D7E5FF",
+          "strokeWidth": 1
+        },
+        {
+          "id": "chip_dev_t",
+          "type": "text",
+          "x": 322,
+          "y": 150,
+          "width": 38,
+          "height": 30,
+          "text": "开发",
+          "fontSize": 12.5,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "shizuku_bg",
+          "type": "rect",
+          "x": 14,
+          "y": 198,
+          "width": 332,
+          "height": 46,
+          "radius": 14,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$mint_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$mint_bot"
+              }
+            ]
+          },
+          "strokeGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#FFFFFFFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#BDE5CEFF"
+              }
+            ]
+          },
+          "strokeWidth": 1.2,
+          "shadow": {
+            "dx": 0,
+            "dy": 3,
+            "blur": 8,
+            "spread": 0,
+            "color": "#16A34A18"
+          },
+          "code": "bg_25d_shizuku_plaque"
+        },
+        {
+          "id": "shizuku_shield",
+          "type": "path",
+          "x": 27,
+          "y": 212,
+          "width": 16,
+          "height": 18,
+          "d": "M8 1 L15 4 V9 C15 13 12 16 8 17 C4 16 1 13 1 9 V4 Z",
+          "fill": "$emerald_ready",
+          "stroke": "#FFFFFFFF",
+          "strokeWidth": 0.9
+        },
+        {
+          "id": "shizuku_text",
+          "type": "text",
+          "x": 50,
+          "y": 198,
+          "width": 236,
+          "height": 46,
+          "text": "Shizuku 已就绪 · 安全设置 / DUMP 已授权",
+          "fontSize": 11.3,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "#193326FF",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "backup_btn",
+          "type": "rect",
+          "x": 292,
+          "y": 208,
+          "width": 44,
+          "height": 26,
+          "radius": 13,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#F5FDF8FF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#DFF3E8FF"
+              }
+            ]
+          },
+          "stroke": "#B3DFC5FF",
+          "strokeWidth": 1,
+          "shadow": {
+            "dx": 0,
+            "dy": 2,
+            "blur": 4,
+            "spread": 0,
+            "color": "#16A34A22"
+          },
+          "code": "bg_25d_backup_btn"
+        },
+        {
+          "id": "backup_text",
+          "type": "text",
+          "x": 292,
+          "y": 208,
+          "width": 44,
+          "height": 26,
+          "text": "备份",
+          "fontSize": 11.5,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "#166534FF",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "tile_timeout",
+          "type": "group",
+          "x": 14,
+          "y": 264,
+          "width": 160,
+          "height": 62,
+          "children": [
+            {
+              "id": "tile_timeout_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 160,
+              "height": 62,
+              "radius": 20,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$cobalt_top"
+                  },
+                  {
+                    "offset": 0.48,
+                    "color": "$cobalt_mid"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$cobalt_bot"
+                  }
+                ]
+              },
+              "strokeGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "#8AB4FFFF"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "#1336A8FF"
+                  }
+                ]
+              },
+              "strokeWidth": 1.4,
+              "shadow": {
+                "dx": 0,
+                "dy": 5,
+                "blur": 12,
+                "spread": 0,
+                "color": "#2457F544"
+              },
+              "code": "bg_25d_pill_active"
+            },
+            {
+              "id": "tile_timeout_lip",
+              "type": "rect",
+              "x": 8,
+              "y": 56,
+              "width": 144,
+              "height": 4,
+              "radius": 2,
+              "fill": "#163BB588"
+            },
+            {
+              "id": "tile_timeout_icon",
+              "type": "ellipse",
+              "x": 14,
+              "y": 19,
+              "width": 24,
+              "height": 24,
+              "fill": "#FFFFFF2E",
+              "stroke": "#FFFFFF55",
+              "strokeWidth": 1
+            },
+            {
+              "id": "tile_timeout_title",
+              "type": "text",
+              "x": 46,
+              "y": 12,
+              "width": 92,
+              "height": 21,
+              "text": "自动息屏时间",
+              "fontSize": 13.5,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#FFFFFFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_timeout_sub",
+              "type": "text",
+              "x": 46,
+              "y": 33,
+              "width": 104,
+              "height": 17,
+              "text": "4 档循环",
+              "fontSize": 10.8,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#DCE8FFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_timeout_gear",
+              "type": "ellipse",
+              "x": 135,
+              "y": 13,
+              "width": 13,
+              "height": 13,
+              "fill": "#FFFFFFDD"
+            }
+          ]
+        },
+        {
+          "id": "tile_shot",
+          "type": "group",
+          "x": 186,
+          "y": 264,
+          "width": 160,
+          "height": 62,
+          "children": [
+            {
+              "id": "tile_shot_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 160,
+              "height": 62,
+              "radius": 20,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$cobalt_top"
+                  },
+                  {
+                    "offset": 0.48,
+                    "color": "$cobalt_mid"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$cobalt_bot"
+                  }
+                ]
+              },
+              "strokeGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "#8AB4FFFF"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "#1336A8FF"
+                  }
+                ]
+              },
+              "strokeWidth": 1.4,
+              "shadow": {
+                "dx": 0,
+                "dy": 5,
+                "blur": 12,
+                "spread": 0,
+                "color": "#2457F544"
+              },
+              "code": "bg_25d_pill_active"
+            },
+            {
+              "id": "tile_shot_lip",
+              "type": "rect",
+              "x": 8,
+              "y": 56,
+              "width": 144,
+              "height": 4,
+              "radius": 2,
+              "fill": "#163BB588"
+            },
+            {
+              "id": "tile_shot_icon",
+              "type": "ellipse",
+              "x": 14,
+              "y": 19,
+              "width": 24,
+              "height": 24,
+              "fill": "#FFFFFF2E",
+              "stroke": "#FFFFFF55",
+              "strokeWidth": 1
+            },
+            {
+              "id": "tile_shot_title",
+              "type": "text",
+              "x": 46,
+              "y": 12,
+              "width": 104,
+              "height": 21,
+              "text": "截屏",
+              "fontSize": 13.5,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#FFFFFFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_shot_sub",
+              "type": "text",
+              "x": 46,
+              "y": 33,
+              "width": 104,
+              "height": 17,
+              "text": "延迟 400ms",
+              "fontSize": 10.8,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#DCE8FFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "tile_black",
+          "type": "group",
+          "x": 14,
+          "y": 338,
+          "width": 160,
+          "height": 62,
+          "children": [
+            {
+              "id": "tile_black_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 160,
+              "height": 62,
+              "radius": 20,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$cobalt_top"
+                  },
+                  {
+                    "offset": 0.48,
+                    "color": "$cobalt_mid"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$cobalt_bot"
+                  }
+                ]
+              },
+              "strokeGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "#8AB4FFFF"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "#1336A8FF"
+                  }
+                ]
+              },
+              "strokeWidth": 1.4,
+              "shadow": {
+                "dx": 0,
+                "dy": 5,
+                "blur": 12,
+                "spread": 0,
+                "color": "#2457F544"
+              },
+              "code": "bg_25d_pill_active"
+            },
+            {
+              "id": "tile_black_lip",
+              "type": "rect",
+              "x": 8,
+              "y": 56,
+              "width": 144,
+              "height": 4,
+              "radius": 2,
+              "fill": "#163BB588"
+            },
+            {
+              "id": "tile_black_icon",
+              "type": "ellipse",
+              "x": 14,
+              "y": 19,
+              "width": 24,
+              "height": 24,
+              "fill": "#FFFFFF2E",
+              "stroke": "#FFFFFF55",
+              "strokeWidth": 1
+            },
+            {
+              "id": "tile_black_title",
+              "type": "text",
+              "x": 46,
+              "y": 12,
+              "width": 104,
+              "height": 21,
+              "text": "纯黑防误触遮罩",
+              "fontSize": 13.5,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#FFFFFFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_black_sub",
+              "type": "text",
+              "x": 46,
+              "y": 33,
+              "width": 104,
+              "height": 17,
+              "text": "悬浮窗已授权",
+              "fontSize": 10.8,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#DCE8FFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "tile_vol",
+          "type": "group",
+          "x": 186,
+          "y": 338,
+          "width": 160,
+          "height": 62,
+          "children": [
+            {
+              "id": "tile_vol_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 160,
+              "height": 62,
+              "radius": 20,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$cobalt_top"
+                  },
+                  {
+                    "offset": 0.48,
+                    "color": "$cobalt_mid"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$cobalt_bot"
+                  }
+                ]
+              },
+              "strokeGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "#8AB4FFFF"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "#1336A8FF"
+                  }
+                ]
+              },
+              "strokeWidth": 1.4,
+              "shadow": {
+                "dx": 0,
+                "dy": 5,
+                "blur": 12,
+                "spread": 0,
+                "color": "#2457F544"
+              },
+              "code": "bg_25d_pill_active"
+            },
+            {
+              "id": "tile_vol_lip",
+              "type": "rect",
+              "x": 8,
+              "y": 56,
+              "width": 144,
+              "height": 4,
+              "radius": 2,
+              "fill": "#163BB588"
+            },
+            {
+              "id": "tile_vol_icon",
+              "type": "ellipse",
+              "x": 14,
+              "y": 19,
+              "width": 24,
+              "height": 24,
+              "fill": "#FFFFFF2E",
+              "stroke": "#FFFFFF55",
+              "strokeWidth": 1
+            },
+            {
+              "id": "tile_vol_title",
+              "type": "text",
+              "x": 46,
+              "y": 12,
+              "width": 104,
+              "height": 21,
+              "text": "音量面板",
+              "fontSize": 13.5,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#FFFFFFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_vol_sub",
+              "type": "text",
+              "x": 46,
+              "y": 33,
+              "width": 104,
+              "height": 17,
+              "text": "媒体控制",
+              "fontSize": 10.8,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#DCE8FFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "tile_ring",
+          "type": "group",
+          "x": 14,
+          "y": 412,
+          "width": 160,
+          "height": 62,
+          "children": [
+            {
+              "id": "tile_ring_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 160,
+              "height": 62,
+              "radius": 20,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "strokeGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "#FFFFFFFF"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "#CFD6E4FF"
+                  }
+                ]
+              },
+              "strokeWidth": 1.3,
+              "shadow": {
+                "dx": 0,
+                "dy": 4,
+                "blur": 10,
+                "spread": 0,
+                "color": "#1E293B1A"
+              },
+              "code": "bg_25d_pill_inactive"
+            },
+            {
+              "id": "tile_ring_icon",
+              "type": "ellipse",
+              "x": 14,
+              "y": 19,
+              "width": 24,
+              "height": 24,
+              "fill": "#64708420",
+              "stroke": "#64708444",
+              "strokeWidth": 1
+            },
+            {
+              "id": "tile_ring_title",
+              "type": "text",
+              "x": 46,
+              "y": 12,
+              "width": 104,
+              "height": 21,
+              "text": "响铃 / 振动 / 静音",
+              "fontSize": 13.0,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_ring_dot",
+              "type": "ellipse",
+              "x": 46,
+              "y": 38,
+              "width": 7,
+              "height": 7,
+              "fill": "$amber_warn"
+            },
+            {
+              "id": "tile_ring_sub",
+              "type": "text",
+              "x": 57,
+              "y": 33,
+              "width": 95,
+              "height": 17,
+              "text": "需勿扰权限",
+              "fontSize": 10.8,
+              "fontWeight": 500,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "tile_ime",
+          "type": "group",
+          "x": 186,
+          "y": 412,
+          "width": 160,
+          "height": 62,
+          "children": [
+            {
+              "id": "tile_ime_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 160,
+              "height": 62,
+              "radius": 20,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "strokeGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "#FFFFFFFF"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "#CFD6E4FF"
+                  }
+                ]
+              },
+              "strokeWidth": 1.3,
+              "shadow": {
+                "dx": 0,
+                "dy": 4,
+                "blur": 10,
+                "spread": 0,
+                "color": "#1E293B1A"
+              },
+              "code": "bg_25d_pill_inactive"
+            },
+            {
+              "id": "tile_ime_icon",
+              "type": "ellipse",
+              "x": 14,
+              "y": 19,
+              "width": 24,
+              "height": 24,
+              "fill": "#64708420",
+              "stroke": "#64708444",
+              "strokeWidth": 1
+            },
+            {
+              "id": "tile_ime_title",
+              "type": "text",
+              "x": 46,
+              "y": 12,
+              "width": 104,
+              "height": 21,
+              "text": "切换输入法",
+              "fontSize": 13.0,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_ime_sub",
+              "type": "text",
+              "x": 46,
+              "y": 33,
+              "width": 104,
+              "height": 17,
+              "text": "打开设置",
+              "fontSize": 10.8,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "tile_invert",
+          "type": "group",
+          "x": 14,
+          "y": 486,
+          "width": 160,
+          "height": 62,
+          "children": [
+            {
+              "id": "tile_invert_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 160,
+              "height": 62,
+              "radius": 20,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$cobalt_top"
+                  },
+                  {
+                    "offset": 0.48,
+                    "color": "$cobalt_mid"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$cobalt_bot"
+                  }
+                ]
+              },
+              "strokeGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "#8AB4FFFF"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "#1336A8FF"
+                  }
+                ]
+              },
+              "strokeWidth": 1.4,
+              "shadow": {
+                "dx": 0,
+                "dy": 5,
+                "blur": 12,
+                "spread": 0,
+                "color": "#2457F544"
+              },
+              "code": "bg_25d_pill_active"
+            },
+            {
+              "id": "tile_invert_lip",
+              "type": "rect",
+              "x": 8,
+              "y": 56,
+              "width": 144,
+              "height": 4,
+              "radius": 2,
+              "fill": "#163BB588"
+            },
+            {
+              "id": "tile_invert_icon",
+              "type": "ellipse",
+              "x": 14,
+              "y": 19,
+              "width": 24,
+              "height": 24,
+              "fill": "#FFFFFF2E",
+              "stroke": "#FFFFFF55",
+              "strokeWidth": 1
+            },
+            {
+              "id": "tile_invert_title",
+              "type": "text",
+              "x": 46,
+              "y": 12,
+              "width": 104,
+              "height": 21,
+              "text": "色彩反转",
+              "fontSize": 13.5,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#FFFFFFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_invert_sub",
+              "type": "text",
+              "x": 46,
+              "y": 33,
+              "width": 104,
+              "height": 17,
+              "text": "Shizuku 已授权",
+              "fontSize": 10.8,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#DCE8FFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "tile_counter",
+          "type": "group",
+          "x": 186,
+          "y": 486,
+          "width": 160,
+          "height": 62,
+          "children": [
+            {
+              "id": "tile_counter_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 160,
+              "height": 62,
+              "radius": 20,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$cobalt_top"
+                  },
+                  {
+                    "offset": 0.48,
+                    "color": "$cobalt_mid"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$cobalt_bot"
+                  }
+                ]
+              },
+              "strokeGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "#8AB4FFFF"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "#1336A8FF"
+                  }
+                ]
+              },
+              "strokeWidth": 1.4,
+              "shadow": {
+                "dx": 0,
+                "dy": 5,
+                "blur": 12,
+                "spread": 0,
+                "color": "#2457F544"
+              },
+              "code": "bg_25d_pill_active"
+            },
+            {
+              "id": "tile_counter_lip",
+              "type": "rect",
+              "x": 8,
+              "y": 56,
+              "width": 144,
+              "height": 4,
+              "radius": 2,
+              "fill": "#163BB588"
+            },
+            {
+              "id": "tile_counter_icon",
+              "type": "ellipse",
+              "x": 14,
+              "y": 19,
+              "width": 24,
+              "height": 24,
+              "fill": "#FFFFFF2E",
+              "stroke": "#FFFFFF55",
+              "strokeWidth": 1
+            },
+            {
+              "id": "tile_counter_title",
+              "type": "text",
+              "x": 46,
+              "y": 12,
+              "width": 104,
+              "height": 21,
+              "text": "计数器",
+              "fontSize": 13.5,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#FFFFFFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "tile_counter_sub",
+              "type": "text",
+              "x": 46,
+              "y": 33,
+              "width": 104,
+              "height": 17,
+              "text": "喝水打卡 · 5",
+              "fontSize": 10.8,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "#DCE8FFFF",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "snack_bg",
+          "type": "rect",
+          "x": 14,
+          "y": 566,
+          "width": 332,
+          "height": 46,
+          "radius": 14,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$snack_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$snack_bot"
+              }
+            ]
+          },
+          "strokeGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#4A5568FF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#0E1117FF"
+              }
+            ]
+          },
+          "strokeWidth": 1.1,
+          "shadow": {
+            "dx": 0,
+            "dy": 8,
+            "blur": 18,
+            "spread": 0,
+            "color": "#0F172A55"
+          },
+          "code": "bg_25d_snackbar"
+        },
+        {
+          "id": "snack_text",
+          "type": "text",
+          "x": 28,
+          "y": 566,
+          "width": 168,
+          "height": 46,
+          "text": "已启用“纯黑防误触遮罩”",
+          "fontSize": 12.2,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "#F8FAFCFF",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "snack_cta",
+          "type": "rect",
+          "x": 198,
+          "y": 574,
+          "width": 110,
+          "height": 30,
+          "radius": 15,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$cobalt_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$cobalt_bot"
+              }
+            ]
+          },
+          "stroke": "#7AA8FFFF",
+          "strokeWidth": 1,
+          "shadow": {
+            "dx": 0,
+            "dy": 3,
+            "blur": 8,
+            "spread": 0,
+            "color": "#2457F566"
+          },
+          "code": "bg_25d_snackbar_cta"
+        },
+        {
+          "id": "snack_cta_t",
+          "type": "text",
+          "x": 198,
+          "y": 574,
+          "width": 110,
+          "height": 30,
+          "text": "添加到控制中心",
+          "fontSize": 11.8,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "#FFFFFFFF",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "snack_close",
+          "type": "text",
+          "x": 316,
+          "y": 566,
+          "width": 22,
+          "height": 46,
+          "text": "×",
+          "fontSize": 16,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "#CBD5E1FF",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "gesture_pill",
+          "type": "rect",
+          "x": 132,
+          "y": 628,
+          "width": 96,
+          "height": 4,
+          "radius": 2,
+          "fill": "#64748B99"
+        }
+      ]
+    },
+    {
+      "id": "tools_sheet",
+      "name": "授权、备份与关于弹层",
+      "width": 360,
+      "height": 792,
+      "background": "$bg_canvas",
+      "unit": "dp",
+      "scale": 1,
+      "state": "tools_hub_open",
+      "children": [
+        {
+          "id": "dim_bg",
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 792,
+          "radius": 0,
+          "fill": "#0F172A66"
+        },
+        {
+          "id": "sheet_bg",
+          "type": "rect",
+          "x": 8,
+          "y": 220,
+          "width": 344,
+          "height": 560,
+          "radius": 26,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#F7F9FCFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#E9EEF6FF"
+              }
+            ]
+          },
+          "strokeGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#FFFFFFFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#CBD5E1FF"
+              }
+            ]
+          },
+          "strokeWidth": 1.4,
+          "shadow": {
+            "dx": 0,
+            "dy": -6,
+            "blur": 20,
+            "spread": 0,
+            "color": "#0F172A33"
+          },
+          "code": "bg_25d_dialog_card"
+        },
+        {
+          "id": "sheet_handle",
+          "type": "rect",
+          "x": 160,
+          "y": 234,
+          "width": 40,
+          "height": 4,
+          "radius": 2,
+          "fill": "#94A3B899"
+        },
+        {
+          "id": "sheet_title",
+          "type": "text",
+          "x": 24,
+          "y": 248,
+          "width": 280,
+          "height": 28,
+          "text": "授权、备份与关于",
+          "fontSize": 17,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "row_shizuku",
+          "type": "group",
+          "x": 20,
+          "y": 288,
+          "width": 320,
+          "height": 54,
+          "children": [
+            {
+              "id": "row_shizuku_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 54,
+              "radius": 16,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "stroke": "#D3DBE8FF",
+              "strokeWidth": 1,
+              "shadow": {
+                "dx": 0,
+                "dy": 2,
+                "blur": 6,
+                "spread": 0,
+                "color": "#1E293B14"
+              }
+            },
+            {
+              "id": "row_shizuku_ic",
+              "type": "ellipse",
+              "x": 14,
+              "y": 14,
+              "width": 26,
+              "height": 26,
+              "fill": "#2457F51A"
+            },
+            {
+              "id": "row_shizuku_t",
+              "type": "text",
+              "x": 50,
+              "y": 9,
+              "width": 250,
+              "height": 20,
+              "text": "Shizuku 一键授权",
+              "fontSize": 14,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "row_shizuku_s",
+              "type": "text",
+              "x": 50,
+              "y": 29,
+              "width": 250,
+              "height": 17,
+              "text": "Shizuku 已就绪 · 安全设置 / DUMP 已授权",
+              "fontSize": 11.2,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "row_export",
+          "type": "group",
+          "x": 20,
+          "y": 352,
+          "width": 320,
+          "height": 54,
+          "children": [
+            {
+              "id": "row_export_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 54,
+              "radius": 16,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "stroke": "#D3DBE8FF",
+              "strokeWidth": 1,
+              "shadow": {
+                "dx": 0,
+                "dy": 2,
+                "blur": 6,
+                "spread": 0,
+                "color": "#1E293B14"
+              }
+            },
+            {
+              "id": "row_export_ic",
+              "type": "ellipse",
+              "x": 14,
+              "y": 14,
+              "width": 26,
+              "height": 26,
+              "fill": "#2457F51A"
+            },
+            {
+              "id": "row_export_t",
+              "type": "text",
+              "x": 50,
+              "y": 9,
+              "width": 250,
+              "height": 20,
+              "text": "导出配置（JSON）",
+              "fontSize": 14,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "row_export_s",
+              "type": "text",
+              "x": 50,
+              "y": 29,
+              "width": 250,
+              "height": 17,
+              "text": "本地导出已启用磁贴、自定义应用与计数器",
+              "fontSize": 11.2,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "row_import",
+          "type": "group",
+          "x": 20,
+          "y": 416,
+          "width": 320,
+          "height": 54,
+          "children": [
+            {
+              "id": "row_import_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 54,
+              "radius": 16,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "stroke": "#D3DBE8FF",
+              "strokeWidth": 1,
+              "shadow": {
+                "dx": 0,
+                "dy": 2,
+                "blur": 6,
+                "spread": 0,
+                "color": "#1E293B14"
+              }
+            },
+            {
+              "id": "row_import_ic",
+              "type": "ellipse",
+              "x": 14,
+              "y": 14,
+              "width": 26,
+              "height": 26,
+              "fill": "#2457F51A"
+            },
+            {
+              "id": "row_import_t",
+              "type": "text",
+              "x": 50,
+              "y": 9,
+              "width": 250,
+              "height": 20,
+              "text": "导入配置（JSON）",
+              "fontSize": 14,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "row_import_s",
+              "type": "text",
+              "x": 50,
+              "y": 29,
+              "width": 250,
+              "height": 17,
+              "text": "从本地 JSON 备份文件恢复配置",
+              "fontSize": 11.2,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "row_update",
+          "type": "group",
+          "x": 20,
+          "y": 480,
+          "width": 320,
+          "height": 54,
+          "children": [
+            {
+              "id": "row_update_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 54,
+              "radius": 16,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "stroke": "#D3DBE8FF",
+              "strokeWidth": 1,
+              "shadow": {
+                "dx": 0,
+                "dy": 2,
+                "blur": 6,
+                "spread": 0,
+                "color": "#1E293B14"
+              }
+            },
+            {
+              "id": "row_update_ic",
+              "type": "ellipse",
+              "x": 14,
+              "y": 14,
+              "width": 26,
+              "height": 26,
+              "fill": "#2457F51A"
+            },
+            {
+              "id": "row_update_t",
+              "type": "text",
+              "x": 50,
+              "y": 9,
+              "width": 250,
+              "height": 20,
+              "text": "检查浩科版更新",
+              "fontSize": 14,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "row_update_s",
+              "type": "text",
+              "x": 50,
+              "y": 29,
+              "width": 250,
+              "height": 17,
+              "text": "当前版本 1.8-haoke.3 · 签名安全检查",
+              "fontSize": 11.2,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "row_site",
+          "type": "group",
+          "x": 20,
+          "y": 544,
+          "width": 320,
+          "height": 54,
+          "children": [
+            {
+              "id": "row_site_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 54,
+              "radius": 16,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "stroke": "#D3DBE8FF",
+              "strokeWidth": 1,
+              "shadow": {
+                "dx": 0,
+                "dy": 2,
+                "blur": 6,
+                "spread": 0,
+                "color": "#1E293B14"
+              }
+            },
+            {
+              "id": "row_site_ic",
+              "type": "ellipse",
+              "x": 14,
+              "y": 14,
+              "width": 26,
+              "height": 26,
+              "fill": "#2457F51A"
+            },
+            {
+              "id": "row_site_t",
+              "type": "text",
+              "x": 50,
+              "y": 9,
+              "width": 250,
+              "height": 20,
+              "text": "浩科工具站",
+              "fontSize": 14,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "row_site_s",
+              "type": "text",
+              "x": 50,
+              "y": 29,
+              "width": 250,
+              "height": 17,
+              "text": "打开 haoke.org 获取更多优化工具",
+              "fontSize": 11.2,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "row_about",
+          "type": "group",
+          "x": 20,
+          "y": 608,
+          "width": 320,
+          "height": 54,
+          "children": [
+            {
+              "id": "row_about_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 54,
+              "radius": 16,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "stroke": "#D3DBE8FF",
+              "strokeWidth": 1,
+              "shadow": {
+                "dx": 0,
+                "dy": 2,
+                "blur": 6,
+                "spread": 0,
+                "color": "#1E293B14"
+              }
+            },
+            {
+              "id": "row_about_ic",
+              "type": "ellipse",
+              "x": 14,
+              "y": 14,
+              "width": 26,
+              "height": 26,
+              "fill": "#2457F51A"
+            },
+            {
+              "id": "row_about_t",
+              "type": "text",
+              "x": 50,
+              "y": 9,
+              "width": 250,
+              "height": 20,
+              "text": "关于快捷设置磁贴",
+              "fontSize": 14,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "row_about_s",
+              "type": "text",
+              "x": 50,
+              "y": 29,
+              "width": 250,
+              "height": 17,
+              "text": "GPL-3.0-or-later · 原作者 Felix Hollederer",
+              "fontSize": 11.2,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "row_credits",
+          "type": "group",
+          "x": 20,
+          "y": 672,
+          "width": 320,
+          "height": 54,
+          "children": [
+            {
+              "id": "row_credits_bg",
+              "type": "rect",
+              "x": 0,
+              "y": 0,
+              "width": 320,
+              "height": 54,
+              "radius": 16,
+              "fillGradient": {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  {
+                    "offset": 0.0,
+                    "color": "$ceramic_top"
+                  },
+                  {
+                    "offset": 1.0,
+                    "color": "$ceramic_bot"
+                  }
+                ]
+              },
+              "stroke": "#D3DBE8FF",
+              "strokeWidth": 1,
+              "shadow": {
+                "dx": 0,
+                "dy": 2,
+                "blur": 6,
+                "spread": 0,
+                "color": "#1E293B14"
+              }
+            },
+            {
+              "id": "row_credits_ic",
+              "type": "ellipse",
+              "x": 14,
+              "y": 14,
+              "width": 26,
+              "height": 26,
+              "fill": "#2457F51A"
+            },
+            {
+              "id": "row_credits_t",
+              "type": "text",
+              "x": 50,
+              "y": 9,
+              "width": 250,
+              "height": 20,
+              "text": "致谢与开源许可",
+              "fontSize": 14,
+              "fontWeight": 700,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_primary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            },
+            {
+              "id": "row_credits_s",
+              "type": "text",
+              "x": 50,
+              "y": 29,
+              "width": 250,
+              "height": 17,
+              "text": "查看第三方组件与完整许可证",
+              "fontSize": 11.2,
+              "fontWeight": 400,
+              "fontFamily": "Noto Sans SC",
+              "fill": "$text_secondary",
+              "align": "left",
+              "verticalAlign": "center",
+              "lineHeight": 1.25
+            }
+          ]
+        },
+        {
+          "id": "sheet_close_btn",
+          "type": "rect",
+          "x": 24,
+          "y": 736,
+          "width": 312,
+          "height": 34,
+          "radius": 17,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$cobalt_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$cobalt_bot"
+              }
+            ]
+          },
+          "stroke": "#7AA8FFFF",
+          "strokeWidth": 1,
+          "code": "bg_25d_dialog_btn_primary"
+        },
+        {
+          "id": "sheet_close_t",
+          "type": "text",
+          "x": 24,
+          "y": 736,
+          "width": 312,
+          "height": 34,
+          "text": "关闭",
+          "fontSize": 13.5,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "#FFFFFFFF",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        }
+      ]
+    },
+    {
+      "id": "dialog_counter",
+      "name": "计数器编辑弹窗",
+      "width": 360,
+      "height": 792,
+      "background": "$bg_canvas",
+      "unit": "dp",
+      "scale": 1,
+      "state": "counter_dialog_open",
+      "children": [
+        {
+          "id": "dim_dlg",
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 792,
+          "radius": 0,
+          "fill": "#0F172A66"
+        },
+        {
+          "id": "dlg_card",
+          "type": "rect",
+          "x": 24,
+          "y": 224,
+          "width": 312,
+          "height": 344,
+          "radius": 24,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#FBFCFEFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#ECEFF6FF"
+              }
+            ]
+          },
+          "strokeGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#FFFFFFFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#CBD5E1FF"
+              }
+            ]
+          },
+          "strokeWidth": 1.4,
+          "shadow": {
+            "dx": 0,
+            "dy": 10,
+            "blur": 24,
+            "spread": 0,
+            "color": "#0F172A40"
+          },
+          "code": "bg_25d_dialog_card"
+        },
+        {
+          "id": "dlg_title",
+          "type": "text",
+          "x": 44,
+          "y": 244,
+          "width": 272,
+          "height": 26,
+          "text": "管理 / 编辑计数器 1",
+          "fontSize": 16.5,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "dlg_well",
+          "type": "rect",
+          "x": 44,
+          "y": 280,
+          "width": 272,
+          "height": 64,
+          "radius": 16,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "#DFE5EFFF"
+              },
+              {
+                "offset": 1.0,
+                "color": "#F5F8FCFF"
+              }
+            ]
+          },
+          "stroke": "#C8D0E0FF",
+          "strokeWidth": 1,
+          "code": "bg_25d_search_trough"
+        },
+        {
+          "id": "dlg_num",
+          "type": "text",
+          "x": 44,
+          "y": 280,
+          "width": 272,
+          "height": 64,
+          "text": "5",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$accent_cobalt",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "dlg_name",
+          "type": "rect",
+          "x": 44,
+          "y": 358,
+          "width": 272,
+          "height": 40,
+          "radius": 12,
+          "fill": "#FFFFFFFF",
+          "stroke": "#D0D7E5FF",
+          "strokeWidth": 1
+        },
+        {
+          "id": "dlg_name_t",
+          "type": "text",
+          "x": 56,
+          "y": 358,
+          "width": 248,
+          "height": 40,
+          "text": "喝水打卡",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "dlg_step",
+          "type": "rect",
+          "x": 44,
+          "y": 408,
+          "width": 272,
+          "height": 40,
+          "radius": 12,
+          "fill": "#FFFFFFFF",
+          "stroke": "#D0D7E5FF",
+          "strokeWidth": 1
+        },
+        {
+          "id": "dlg_step_t",
+          "type": "text",
+          "x": 56,
+          "y": 408,
+          "width": 248,
+          "height": 40,
+          "text": "步长：+1",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "left",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "dlg_minus",
+          "type": "rect",
+          "x": 44,
+          "y": 460,
+          "width": 84,
+          "height": 38,
+          "radius": 14,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "stroke": "#CFD6E4FF",
+          "strokeWidth": 1,
+          "code": "bg_25d_dialog_btn_secondary"
+        },
+        {
+          "id": "dlg_minus_t",
+          "type": "text",
+          "x": 44,
+          "y": 460,
+          "width": 84,
+          "height": 38,
+          "text": "-1",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_primary",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "dlg_plus",
+          "type": "rect",
+          "x": 138,
+          "y": 460,
+          "width": 84,
+          "height": 38,
+          "radius": 14,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "stroke": "#CFD6E4FF",
+          "strokeWidth": 1
+        },
+        {
+          "id": "dlg_plus_t",
+          "type": "text",
+          "x": 138,
+          "y": 460,
+          "width": 84,
+          "height": 38,
+          "text": "+1",
+          "fontSize": 14,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$accent_cobalt",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "dlg_reset",
+          "type": "rect",
+          "x": 232,
+          "y": 460,
+          "width": 84,
+          "height": 38,
+          "radius": 14,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "stroke": "#CFD6E4FF",
+          "strokeWidth": 1
+        },
+        {
+          "id": "dlg_reset_t",
+          "type": "text",
+          "x": 232,
+          "y": 460,
+          "width": 84,
+          "height": 38,
+          "text": "归零",
+          "fontSize": 13.5,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_secondary",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "dlg_cancel",
+          "type": "rect",
+          "x": 44,
+          "y": 512,
+          "width": 130,
+          "height": 40,
+          "radius": 20,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$ceramic_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$ceramic_bot"
+              }
+            ]
+          },
+          "stroke": "#CFD6E4FF",
+          "strokeWidth": 1,
+          "code": "bg_25d_dialog_btn_secondary"
+        },
+        {
+          "id": "dlg_cancel_t",
+          "type": "text",
+          "x": 44,
+          "y": 512,
+          "width": 130,
+          "height": 40,
+          "text": "取消",
+          "fontSize": 13.5,
+          "fontWeight": 500,
+          "fontFamily": "Noto Sans SC",
+          "fill": "$text_secondary",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        },
+        {
+          "id": "dlg_save",
+          "type": "rect",
+          "x": 186,
+          "y": 512,
+          "width": 130,
+          "height": 40,
+          "radius": 20,
+          "fillGradient": {
+            "type": "linear",
+            "angle": 180,
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": "$cobalt_top"
+              },
+              {
+                "offset": 1.0,
+                "color": "$cobalt_bot"
+              }
+            ]
+          },
+          "stroke": "#7AA8FFFF",
+          "strokeWidth": 1,
+          "code": "bg_25d_dialog_btn_primary"
+        },
+        {
+          "id": "dlg_save_t",
+          "type": "text",
+          "x": 186,
+          "y": 512,
+          "width": 130,
+          "height": 40,
+          "text": "保存",
+          "fontSize": 13.5,
+          "fontWeight": 700,
+          "fontFamily": "Noto Sans SC",
+          "fill": "#FFFFFFFF",
+          "align": "center",
+          "verticalAlign": "center",
+          "lineHeight": 1.25
+        }
+      ]
+    }
+  ]
+}

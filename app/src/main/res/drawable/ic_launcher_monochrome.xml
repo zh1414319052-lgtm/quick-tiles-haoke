@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top-left tile (solid rounded square) -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M35,30 L47,30 A5,5 0 0 1 52,35 L52,47 A5,5 0 0 1 47,52 L35,52 A5,5 0 0 1 30,47 L30,35 A5,5 0 0 1 35,30 Z" />
+    <!-- Top-right tile (outline rounded square) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2.8"
+        android:pathData="M61,31.4 L73,31.4 A3.6,3.6 0 0 1 76.6,35 L76.6,47 A3.6,3.6 0 0 1 73,50.6 L61,50.6 A3.6,3.6 0 0 1 57.4,47 L57.4,35 A3.6,3.6 0 0 1 61,31.4 Z" />
+    <!-- Bottom-left tile (outline rounded square) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2.8"
+        android:pathData="M35,57.4 L47,57.4 A3.6,3.6 0 0 1 50.6,61 L50.6,73 A3.6,3.6 0 0 1 47,76.6 L35,76.6 A3.6,3.6 0 0 1 31.4,73 L31.4,61 A3.6,3.6 0 0 1 35,57.4 Z" />
+    <!-- Bottom-right tile (solid rounded square) -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M61,56 L73,56 A5,5 0 0 1 78,61 L78,73 A5,5 0 0 1 73,78 L61,78 A5,5 0 0 1 56,73 L56,61 A5,5 0 0 1 61,56 Z" />
+</vector>

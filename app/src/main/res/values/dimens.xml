@@ -2,4 +2,13 @@
 <resources>
     <dimen name="custom_app_padding">24dp</dimen>
     <dimen name="custom_app_top">12dp</dimen>
+    <dimen name="qt_page_padding_h">14dp</dimen>
+    <dimen name="qt_tile_height">68dp</dimen>
+    <dimen name="qt_tile_radius">21dp</dimen>
+    <dimen name="qt_tile_gap">10dp</dimen>
+    <dimen name="qt_search_height">46dp</dimen>
+    <dimen name="qt_chip_height">34dp</dimen>
+    <dimen name="qt_header_title_sp">20sp</dimen>
+    <dimen name="qt_tile_title_sp">14sp</dimen>
+    <dimen name="qt_tile_sub_sp">11.2sp</dimen>
 </resources>

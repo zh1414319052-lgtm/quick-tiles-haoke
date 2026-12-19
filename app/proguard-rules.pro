@@ -19,3 +19,11 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Keep Shizuku UserService and AIDL interfaces (instantiated via reflection by Shizuku server)
+-keep class com.flxholle.quicktiles.shizuku.** { *; }
+-keep class rikka.shizuku.** { *; }
+-dontwarn rikka.shizuku.**
+
+# Keep Haoke Ed25519 signed update client
+-keep class com.flxholle.quicktiles.updates.** { *; }

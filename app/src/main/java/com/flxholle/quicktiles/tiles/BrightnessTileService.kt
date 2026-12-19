@@ -20,6 +20,7 @@ import android.graphics.drawable.Icon
 import android.provider.Settings
 import com.flxholle.quicktiles.R
 import com.flxholle.quicktiles.abstract_tiles.ModifySystemSettingsTileService
+import com.flxholle.quicktiles.utils.SharedPreferencesUtil
 import com.flxholle.quicktiles.utils.WriteSystemSettingsUtils
 
 class BrightnessTileService : ModifySystemSettingsTileService<Int>() {
@@ -44,14 +45,14 @@ class BrightnessTileService : ModifySystemSettingsTileService<Int>() {
     }
 
     override fun getValueList(): List<Int> {
-        return listOf(0, 85, 170, 255)
+        return SharedPreferencesUtil.getBrightnessPresets(this)
     }
 
     override fun getIcon(value: Int): Icon {
         val iconResource =
-                if (value <= 0)
+                if (value <= 30)
                     R.drawable.ic_brightness_low
-                else if (value <= 170)
+                else if (value <= 180)
                     R.drawable.ic_brightness_medium
                 else
                     R.drawable.ic_brightness_high

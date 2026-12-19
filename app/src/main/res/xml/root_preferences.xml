@@ -2,7 +2,16 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <com.bytehamster.lib.preferencesearch.SearchPreference android:key="searchPreference" />
 
-    <PreferenceCategory android:title="@string/media_control">
+    <Preference
+        android:key="empty_enabled_hint"
+        android:selectable="false"
+        android:summary="@string/empty_enabled_tiles_summary"
+        android:title="@string/empty_enabled_tiles"
+        app:isPreferenceVisible="false" />
+
+    <PreferenceCategory
+        android:key="cat_media"
+        android:title="@string/media_control">
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_play_pause"
             android:key="play_pause"
@@ -25,7 +34,9 @@
             android:title="@string/open_volume_panel" />
     </PreferenceCategory>
 
-    <PreferenceCategory android:title="@string/open_apps">
+    <PreferenceCategory
+        android:key="cat_apps"
+        android:title="@string/open_apps">
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_alarm_add"
             android:key="new_alarm"
@@ -78,9 +89,31 @@
             android:icon="@drawable/ic_open_in_new"
             android:key="custom_app_five"
             android:title="@string/custom_app" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_open_in_new"
+            android:key="custom_app_six"
+            android:title="@string/custom_app" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_open_in_new"
+            android:key="custom_app_seven"
+            android:title="@string/custom_app" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_open_in_new"
+            android:key="custom_app_eight"
+            android:title="@string/custom_app" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_open_in_new"
+            android:key="custom_app_nine"
+            android:title="@string/custom_app" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_open_in_new"
+            android:key="custom_app_ten"
+            android:title="@string/custom_app" />
     </PreferenceCategory>
 
-    <PreferenceCategory android:title="@string/open_settings">
+    <PreferenceCategory
+        android:key="cat_settings"
+        android:title="@string/open_settings">
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_search"
             android:key="search_settings"
@@ -89,6 +122,10 @@
             android:icon="@drawable/ic_language"
             android:key="open_language"
             android:title="@string/languages" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_keyboard"
+            android:key="input_method_picker"
+            android:title="@string/input_method_picker" />
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_dictionary"
             android:key="open_user_dictionary"
@@ -131,11 +168,19 @@
             android:title="@string/about_phone" />
     </PreferenceCategory>
 
-    <PreferenceCategory android:title="@string/system_utilities">
+    <PreferenceCategory
+        android:key="cat_utilities"
+        android:title="@string/system_utilities">
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_screen_infinity"
             android:key="screen_timeout"
             android:title="@string/screen_timeout" />
+        <MultiSelectListPreference
+            android:defaultValue="@array/screen_timeout_defaults"
+            android:entries="@array/screen_timeout_entries"
+            android:entryValues="@array/screen_timeout_values"
+            android:key="screen_timeout_presets"
+            android:title="@string/screen_timeout_presets" />
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_keep_screen_on_enabled"
             android:key="keep_screen_on"
@@ -145,7 +190,16 @@
             android:entries="@array/keep_screen_on_customize_values"
             android:entryValues="@array/keep_screen_on_customize"
             android:key="keep_screen_on_customize"
-            android:title="@string/on_which_connection" />
+            android:title="@string/on_which_connection"
+            app:useSimpleSummaryProvider="true" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_ring_volume"
+            android:key="ring_vibrate"
+            android:title="@string/ring_vibrate" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_ring_volume"
+            android:key="ringer_mode_cycle"
+            android:title="@string/ringer_mode_cycle" />
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_ring_volume"
             android:key="switch_states"
@@ -158,6 +212,12 @@
             android:icon="@drawable/ic_brightness_high"
             android:key="adjust_brightness"
             android:title="@string/adjust_brightness" />
+        <MultiSelectListPreference
+            android:defaultValue="@array/brightness_defaults"
+            android:entries="@array/brightness_entries"
+            android:entryValues="@array/brightness_values"
+            android:key="brightness_presets"
+            android:title="@string/brightness_presets" />
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_brightness_auto"
             android:key="adaptive_brightness"
@@ -167,9 +227,28 @@
             android:key="grayscale"
             android:title="@string/grayscale" />
         <SwitchPreferenceCompat
+            android:icon="@drawable/ic_invert_colors"
+            android:key="color_inversion"
+            android:title="@string/color_inversion" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_aod"
+            android:key="always_on_display"
+            android:title="@string/always_on_display" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_black_screen"
+            android:key="black_screen"
+            android:title="@string/black_screen" />
+        <SwitchPreferenceCompat
             android:icon="@drawable/ic_screenshot"
             android:key="take_screenshot"
             android:title="@string/screenshot" />
+        <ListPreference
+            android:defaultValue="400"
+            android:entries="@array/screenshot_delay_entries"
+            android:entryValues="@array/screenshot_delay_values"
+            android:key="screenshot_delay_ms"
+            android:title="@string/screenshot_delay_title"
+            app:useSimpleSummaryProvider="true" />
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_screen_lock_rotation"
             android:key="force_rotation"
@@ -204,17 +283,35 @@
             android:title="@string/heads_up" />
     </PreferenceCategory>
 
-    <PreferenceCategory android:title="@string/miscellaneous">
+    <PreferenceCategory
+        android:key="cat_misc"
+        android:title="@string/miscellaneous">
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_exposure_plus_1"
             android:key="counter"
             android:title="@string/counter" />
         <Preference
             android:key="reset_counter"
-            android:title="@string/reset_counter" />
+            android:title="@string/manage_counter_1" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_exposure_plus_1"
+            android:key="counter_two"
+            android:title="@string/counter_two" />
+        <Preference
+            android:key="manage_counter_2"
+            android:title="@string/manage_counter_2" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_exposure_plus_1"
+            android:key="counter_three"
+            android:title="@string/counter_three" />
+        <Preference
+            android:key="manage_counter_3"
+            android:title="@string/manage_counter_3" />
     </PreferenceCategory>
 
-    <PreferenceCategory android:title="@string/development">
+    <PreferenceCategory
+        android:key="cat_dev"
+        android:title="@string/development">
         <SwitchPreferenceCompat
             android:icon="@drawable/ic_usb_debugging_enabled"
             android:key="usb_debugging"
@@ -228,7 +325,7 @@
             android:key="demo_mode"
             android:title="@string/demo_mode" />
         <SwitchPreferenceCompat
-            android:icon="@drawable/ic_demo_mode_enabled"
+            android:icon="@drawable/ic_developer_mode"
             android:key="developer_options"
             android:title="@string/developer_options" />
         <SwitchPreferenceCompat
@@ -250,7 +347,32 @@
             android:title="@string/finish_activities" />
     </PreferenceCategory>
 
-    <PreferenceCategory android:title="@string/credits">
+    <PreferenceCategory
+        android:key="cat_tools"
+        android:title="@string/tools_and_backup">
+        <Preference
+            android:icon="@drawable/ic_developer_mode"
+            android:key="shizuku_status"
+            android:title="@string/shizuku_authorization" />
+        <Preference
+            android:icon="@drawable/ic_folder"
+            android:key="backup_config"
+            android:summary="@string/backup_config_summary"
+            android:title="@string/backup_config" />
+        <Preference
+            android:icon="@drawable/ic_history"
+            android:key="restore_config"
+            android:summary="@string/restore_config_summary"
+            android:title="@string/restore_config" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="cat_about"
+        android:title="@string/about">
+        <Preference
+            android:icon="@drawable/ic_info"
+            android:key="about"
+            android:title="@string/about" />
         <Preference
             android:icon="@drawable/ic_info"
             android:key="credits"

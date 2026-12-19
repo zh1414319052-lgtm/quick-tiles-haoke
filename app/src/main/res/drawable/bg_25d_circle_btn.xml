@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="2dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/surface_ceramic_shadow" />
+        </shape>
+    </item>
+    <item android:bottom="2dp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="270"
+                android:startColor="@color/surface_ceramic_rim_top"
+                android:endColor="@color/surface_ceramic_rim_bot" />
+        </shape>
+    </item>
+    <item android:bottom="3dp" android:left="1dp" android:right="1dp" android:top="1dp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="270"
+                android:startColor="@color/surface_ceramic_top"
+                android:endColor="@color/surface_ceramic_bot" />
+        </shape>
+    </item>
+</layer-list>

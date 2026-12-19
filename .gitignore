@@ -86,3 +86,12 @@ lint/tmp/
 
 # Android Profiling
 *.hprof
+
+# Haoke formal hygiene & macOS/Kotlin metadata
+.kotlin/
+.DS_Store
+._*
+*.jks
+*.keystore
+*.p12
+*.pfx

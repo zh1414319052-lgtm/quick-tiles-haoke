@@ -1,239 +1,77 @@
-<div style="text-align: center;">
-
-[![Latest Release](https://img.shields.io/gitlab/v/release/flxholle/quick-tiles?style=for-the-badge)](https://gitlab.com/flxholle/quick-tiles/-/releases)
-[![Contributors](https://img.shields.io/gitlab/contributors/flxholle/quick-tiles?style=for-the-badge)](https://gitlab.com/flxholle/quick-tiles/-/graphs/master)
-[![Forks](https://img.shields.io/gitlab/forks/flxholle/quick-tiles?style=for-the-badge)](https://gitlab.com/flxholle/quick-tiles/-/forks)
-[![Stargazers](https://img.shields.io/gitlab/stars/flxholle/quick-tiles?style=for-the-badge)](https://gitlab.com/flxholle/quick-tiles/-/starrers)
-[![Issues](https://img.shields.io/gitlab/issues/open/flxholle/quick-tiles?style=for-the-badge)](https://gitlab.com/flxholle/quick-tiles/-/issues)
-[![License](https://img.shields.io/badge/license-GPLv3-lightgray.svg?style=for-the-badge)](https://gitlab.com/flxholle/quick-tiles/-/blob/master/LICENSE.txt)
-
-[#top]
-
-</div>
-
-
-<br />
-<div align="center">
-<img src="./appicon.png" alt="Logo" width="80" height="80">
-
-<h3 align="center">QuickTiles</h3>
-
-<p align="center">
-    Add custom quick settings tiles to your Android device.
-    <br />
-    <a href="#about-the-project">View Project</a>
-    &middot;
-    <a href="https://gitlab.com/flxholle/quick-tiles/-/issues/new?issue%5Bissue_type%5D=issue">Report Bug</a>
-    &middot;
-    <a href="https://gitlab.com/flxholle/quick-tiles/-/issues/new?issue%5Bissue_type%5D=enhancement">Request Feature</a>
-  </p>
-
-</div>
-
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li><a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#built-with">Built With</a></li>
-      </ul>
-    </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#google-play-protect-warning">Google Play Protect Warning</a></li>
-    <li><a href="#contributing">Contributing</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
-        <li><a href="#how-to-contribute">How to Contribute</a></li>
-      </ul>
-    </li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
-  </ol>
-</details>
-
-## About The Project
-QuickTiles lets you add custom quick settings tiles to your Android device, enabling fast access to
-your favorite actions and shortcuts. The app is open source and privacy-friendly.
-
-
-<img src="./fastlane/metadata/android/en/images/phoneScreenshots/1.png?inline=false" width=200 alt="Screenshot">
-<img src="./fastlane/metadata/android/en/images/phoneScreenshots/2.png?inline=false" width=200 alt="Screenshot">
-
-### Download
-
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-alt="Get it on F-Droid"
-height="80">](https://f-droid.org/packages/com.asdoi.quicktiles/)
-[<img src="https://raw.githubusercontent.com/LibreShift/red-moon/master/art/direct-apk-download.png"
-      alt="Direct apk download"
-      height="80">](https://gitlab.com/flxholle/quick-tiles/-/releases)
-
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-### Features ✨
-
-- 🎵 Media control (play/pause, next, previous, media volume)
-- 🔊 Show volume panel
-- 📅 New event/alarm/timer
-- 📞 Make call
-- 📷 Take photo/record video
-- 🧮 Open calculator/file manager
-- 📱 Open custom apps
-- 🔍 Search settings
-- 🌐 Open languages
-- 📖 Open dictionary/privacy
-- 🔗 Open VPN/data usage/screen cast/connected devices/about
-- ⏲️ Set screen timeout
-- 🔔 Switch volume modes (normal, vibrate, priority only, alarms only, total silence)
-- 💡 Adjust brightness
-- 🌙 Adaptive brightness toggle
-- 🌑 Grayscale
-- 📸 Take screenshot
-- 🔄 Force rotation (0°, 90°, 180°, 270°)
-- 🔒 Lock screen
-- 🖥️ Split screen
-- 📳 Set vibration on calls
-- ⚡ Open power menu
-- 🔋 Show battery level
-- 🔢 Counter
-- 🐞 Enable/disable USB debugging
-- 🕹️ Enable/Disable demo mode
-- 🛠️ Open developer options
-- 🌙 Enable/Disable keep screen on
-- 🏃 Set animator duration scale
-- 🚫 Disable all animations
-- 🏁 Always finish activities
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-### Built With
-
-* ![Android](https://img.shields.io/badge/Android-Studio-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-* ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-* ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-* ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-## Usage
-
-After installing, open QuickTiles and enable the tiles you want to use. You can then access them
-from the quick settings panel on your Android device.
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-## Google Play Protect Warning
-
-**Important:**
-Google Play Protect may warn that QuickTiles is a "harmful app."
-This is a false positive. You can check the full source code in this repository — there is no
-malicious activity.
-
-If you disable Play Protect, Android may still periodically show warnings. This seems to be because
-Android stores previously detected warnings and repeats them, even after Play Protect is turned off.
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-## Contributing
-
-Contributions make open source amazing. If you have an idea or fix, please:
-
-### Prerequisites
-
-- Android Studio
-- Android device or emulator
-
-### Installation
-
-1. Clone the repo
-
-```sh
-   git clone https://gitlab.com/flxholle/quick-tiles.git
-```
-
-2. Open the project in Android Studio.
-3. Build and run the app on your device.
-
-### How to Contribute
-
-1. Fork the Project
-2. Create a new branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-## Roadmap
-
-- Add customizations to "Demo Mode"
-  from [Dev-QuickSettings (feature/settings)](https://github.com/adriangl/Dev-QuickSettings/tree/feature/settings)
-- Add JobServices to check if the system settings were manually changed by the user
-- Fix the delay after a tile is pressed
-
-## License
-
-Distributed under the GPLv3 License. See `LICENSE` for details.
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-## Contact
-
-Felix Hollederer - [@flxholle](https://gitlab.com/flxholle) - flxholle@posteo.com
-
-Project
-Link: [https://gitlab.com/flxholle/quick-tiles](https://gitlab.com/flxholle/quick-tiles)
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-## Acknowledgments
-
-### Icons
-
-- Old App icon by [Freepik](https://www.flaticon.com/authors/freepik)
-  from [Flaticon](https://www.flaticon.com/)
-- New App Icon generated with DALL-E 3
-  ([OpenAI](https://openai.com/dall-e-3/))
-- Toggle-split-screen icon by [Smashicons](https://www.flaticon.com/authors/smashicons)
-  from [Flaticon](https://www.flaticon.com/)
-
-### Open Source Projects
-
-- [Dev-Tiles](https://github.com/mustafa01ali/Dev-Tiles) by Mustafa
-  Ali ([Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt))
-- [Dev-QuickSettings](https://github.com/adriangl/Dev-QuickSettings) by Adrián
-  García ([Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt))
-- [Adaptive Brightness Tile](https://github.com/rascarlo/AdaptiveBrightnessTile) by
-  rascarlo ([GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.txt))
-- [PowerButtonTile](https://github.com/rascarlo/PowerButtonTile) by
-  rascarlo ([GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.txt))
-- [Greyscale](https://github.com/fei-ke/Greyscale) by
-  fei-ke ([Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt))
-
-<div align="right">(<a href="#top">back to top</a>)</div>
-
-
-[contributors-shield]: https://img.shields.io/gitlab/contributors/flxholle/quick-tiles?style=for-the-badge
-
-[contributors-url]: https://gitlab.com/flxholle/quick-tiles/-/graphs/master
-
-[forks-shield]: https://img.shields.io/gitlab/forks/flxholle/quick-tiles?style=for-the-badge
-
-[forks-url]: https://gitlab.com/flxholle/quick-tiles/-/forks
-
-[stars-shield]: https://img.shields.io/gitlab/stars/flxholle/quick-tiles?style=for-the-badge
-
-[stars-url]: https://gitlab.com/flxholle/quick-tiles/-/starrers
-
-[issues-shield]: https://img.shields.io/gitlab/issues/flxholle/quick-tiles?style=for-the-badge
-
-[issues-url]: https://gitlab.com/flxholle/quick-tiles/-/issues
-
-[license-shield]: https://img.shields.io/badge/license-Unlicense-blue.svg?style=for-the-badge
-
-[license-url]: https://gitlab.com/flxholle/quick-tiles/-/blob/master/LICENSE.txt
+# 快捷设置磁贴（QuickTiles）浩科优化版
+
+> **非官方修改优化版说明**：本项目基于开源 Android 应用 **[QuickTiles](https://gitlab.com/flxholle/quick-tiles)**（原作者：Felix Hollederer / `@flxholle`，上游基线 `v1.8` / 提交 `c2c75bd`，许可证 **GPL-3.0-or-later**）修改优化，由浩科工具站社区维护，**并非原作者官方版本**。  
+> **Unofficial Modified Build Notice**: This repository contains the corresponding GPL-3.0-or-later source code for the Haoke-optimized edition of **[QuickTiles](https://gitlab.com/flxholle/quick-tiles)** by Felix Hollederer (`@flxholle`), based on upstream `v1.8` (`c2c75bd`). It is **not** the official upstream release.
+
+---
+
+## 下载与源码 / Download & Source
+
+- **安装包下载页面 / Installer Download Page**：[https://www.haoke.org/software/eb39dc102faaad1c](https://www.haoke.org/software/eb39dc102faaad1c)（本 GitHub 仓库仅提供对应开源源码，不附带 APK 安装包）
+- **对应源码仓库 / Corresponding Source**：[https://github.com/zh1414319052-lgtm/quick-tiles-haoke](https://github.com/zh1414319052-lgtm/quick-tiles-haoke)（分支 `haoke-opt`，标签 `1.8-haoke.3`）
+- **当前版本 / Current Version**：`1.8-haoke.3`（`versionCode = 21`，`applicationId = com.asdoi.quicktiles.haoke`，`minSdk 24` / `targetSdk 35`）
+- **正式安装包校验 / Release APK Integrity**：
+  - 文件名：`快捷设置磁贴_1.8-haoke.3_Android_正式版.apk`
+  - 文件大小：`6,494,379` 字节（约 `6.19 MB`）
+  - SHA-256：`8a3c312116041c0846eb74e369cc9dfaa724d3e3b64a0ab0020799055a83b95b`
+  - 签名证书 SHA-256：`3781fdc52abda7399ca43f30c8a110d6b14c61f0a3b65aab123c4e1dfa586fc3`（RSA-4096，APK Signature Scheme v1/v2/v3）
+
+---
+
+## 核心优化与新增功能 / Key Enhancements
+
+### 1. 风格 A（2.5D）全新界面与自适应图标
+- 重新设计并还原 **2.5D 柔光微立体瓷片/键帽视觉体系**（浅色/深色双主题适配、两列磁贴键帽网格、固定顶栏与搜索槽、筛选胶囊、Shizuku 状态铭牌、工具中心弹窗、计数器弹窗及轻量按压反馈/横幅动画，遵循系统“减少动态效果”偏好）。
+- 全新同风格 **2.5D 自适应应用图标**（`mdpi`–`xxxhdpi` + Android 13 单色图标层 `<monochrome>`）。
+- 完整简体中文 / 英文双语（262 项可翻译字符串在 `values/`、`values-en/` 及全部 8 个 `values-zh*` 目录保持一致，严格按系统首选语言列表第一项切换）。
+
+### 2. 68 个快捷设置磁贴与 10 项实用增强
+- **长按磁贴直达设置 + “仅看已启用”筛选**：`SettingsActivity` 响应 `QS_TILE_PREFERENCES`，顶栏支持一键筛选已启用磁贴。
+- **息屏/亮度自定义档位与独立声音模式磁贴**：多选预设档位；新增 `RingVibrateTileService`（响铃↔振动，免勿扰权限）与 `RingerModeCycleTileService`（三态循环）。
+- **截屏自动收起控制中心与延时设置**：API 31+ 原生收起通知栏，API 28–30 经非导出瞬时透明页收起，支持 `0 / 250 / 400 / 700 / 1000 ms` 延时。
+- **10 个自定义应用槽位与 12 款图标定制**：扩展至 `OpenAppOne~TenTileService`，支持应用搜索与 3×4 图标网格。
+- **输入法切换磁贴**：`InputMethodPickerTileService` + 非导出透明页唤起系统输入法选择器。
+- **权限状态汇总与 Shizuku 一键免 Root 授权**：集成 `dev.rikka.shizuku:api/provider:13.1.5`，保留 ADB 与异步超时保护的 Root 授权方式，授权后自动启用开关。
+- **AMOLED 纯黑伪息屏遮罩**：`BlackScreenTileService`（可选 `SYSTEM_ALERT_WINDOW` 权限），支持双击或上滑退出。
+- **3 组独立计数器**：支持自定义名称、步长与弹窗实时增减/归零。
+- **颜色反转与息屏显示（AOD）磁贴**：`ColorInversionTileService` 与 `AlwaysOnDisplayTileService`（实际效果视厂商 ROM 支持而定）。
+- **本地 JSON 配置备份与恢复（SAF）**：无需存储权限，类型化 schema v1、`1 MB` 上限、严格白名单与两阶段提交，恢复时不拉起 `su`。
+
+> 保留边界：按安全与兼容性原则，**未纳入**静默切换 Wi-Fi/5G/NFC 等系统受限开关及自定义 Root Shell 脚本执行器。
+
+### 3. 签名校验更新检查说明（隐私与网络披露）
+- 本正式版接入 **Android v2 Ed25519 签名更新检查客户端**（`com.flxholle.quicktiles.updates`，为此新增 `android.permission.INTERNET` 权限）。
+- 仅在用户主动点击“检查更新”或应用前台满足冷却周期时，向 `https://haoke.org/api/client-updates/v2/Android/...` 发起 HTTPS 只读检查，使用内置 Ed25519 公钥离线验签响应并校验证书指纹；仅打开经校验的 `https://haoke.org/software/...` 官方详情页，**不自动下载或静默安装 APK，不含任何广告、遥测或设备信息上报**。
+- 在浩科工具站对应平台版本完成阶段 B 绑定前，更新接口将按预期返回 `CHANNEL_NOT_READY`（不会误报“已是最新”）。
+
+---
+
+## 构建说明 / Build Instructions
+
+- 环境要求：JDK 21（Temurin 21）、Android SDK 35（`compileSdk 35`、`targetSdk 35`、`minSdk 24`）
+- Debug / QA 构建：`./gradlew --no-daemon assembleDebug`
+- 单元测试：`./gradlew --no-daemon testDebugUnitTest testReleaseUnitTest`
+- Lint 检查：`./gradlew --no-daemon lintRelease`
+- 未签名 Release 构建：`./gradlew --no-daemon assembleRelease`（随后使用自有 keystore 执行 `zipalign` 与 `apksigner sign`）
+
+## 当前核验状态 / Verification Status
+
+- `testDebugUnitTest`：**11/11 通过**
+- `testReleaseUnitTest`：**11/11 通过**
+- `lintRelease`：**0 错误**（104 项非阻塞警告）
+- 正式签名与包体审计：v1/v2/v3 签名验证通过；APK 1,075 条目扫描 0 敏感文件/私钥/本地路径泄漏
+- 视觉基线审计：Workbench v2 风格 A（2.5D）对比基准图 `combinedScore = 83.22`、`colorSimilarity = 88.69`
+- 真机安装、动态交互、Shizuku/悬浮窗/SAF 实测与流畅度采样：**`NOT TESTED`**（当前本机无已连接的 USB 物理安卓设备，未启动模拟器替代）
+
+---
+
+## 致谢与许可证 / Credits & License
+
+- **上游项目**：[QuickTiles](https://gitlab.com/flxholle/quick-tiles) by Felix Hollederer (`@flxholle`) — [GNU GPL-3.0-or-later](./LICENSE)
+- **主要第三方开源依赖**：
+  - AndroidX / Material Components / Kotlin（Apache-2.0）
+  - [Shizuku API & Provider](https://github.com/RikkaApps/Shizuku-API) `13.1.5`（Apache-2.0）
+  - [AboutLibraries](https://github.com/mikepenz/AboutLibraries) `12.2.4`（Apache-2.0）
+  - [SearchPreference](https://github.com/ByteHamster/SearchPreference) `2.7.3`（MIT）
+- 上游源码中复用的社区开源实现：[Dev-Tiles](https://github.com/mustafa01ali/Dev-Tiles)（Apache-2.0）、[Dev-QuickSettings](https://github.com/adriangl/Dev-QuickSettings)（Apache-2.0）、[Adaptive Brightness Tile](https://github.com/rascarlo/AdaptiveBrightnessTile)（GPLv3）、[PowerButtonTile](https://github.com/rascarlo/PowerButtonTile)（GPLv3）、[Greyscale](https://github.com/fei-ke/Greyscale)（Apache-2.0）
+- **免责声明 / No Warranty**：本软件按“现状（AS-IS）”提供，不附带任何明示或默示担保，详见根目录 `LICENSE` 文件。

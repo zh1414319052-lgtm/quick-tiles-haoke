@@ -83,6 +83,7 @@ class DoNotDisturbSwitchTileService : NotificationPolicyTileService<Int>() {
 //                        SILENCE_MODE -> AM_SILENCE_MODE
                         else -> AM_NORMAL_MODE
                     }
+            notificationManager.setInterruptionFilter(NONE)
             audioManager.ringerMode = amMode
         }
         return true

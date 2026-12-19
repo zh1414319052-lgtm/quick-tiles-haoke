@@ -18,7 +18,7 @@ class MediaVolumeTileService : SelectionTileService<Int>() {
     }
 
     override fun queryValue(): Int {
-        val audioManager = getSystemService(AUDIO_SERVICE) as AudioManager
+        val audioManager = getSystemService(AUDIO_SERVICE) as? AudioManager ?: return LOUD
         return if (audioManager.getStreamVolume(SETTING) == 0)
             MUTED
         else
@@ -30,8 +30,13 @@ class MediaVolumeTileService : SelectionTileService<Int>() {
     }
 
     override fun saveValue(value: Int): Boolean {
-        val audioManager = getSystemService(AUDIO_SERVICE) as AudioManager
-        audioManager.adjustStreamVolume(AudioManager.STREAM_MUSIC, AudioManager.ADJUST_TOGGLE_MUTE, AudioManager.FLAG_SHOW_UI)
+        val audioManager = getSystemService(AUDIO_SERVICE) as? AudioManager ?: return false
+        val direction = if (value == MUTED) {
+            AudioManager.ADJUST_MUTE
+        } else {
+            AudioManager.ADJUST_UNMUTE
+        }
+        audioManager.adjustStreamVolume(AudioManager.STREAM_MUSIC, direction, AudioManager.FLAG_SHOW_UI)
         return true
     }
 

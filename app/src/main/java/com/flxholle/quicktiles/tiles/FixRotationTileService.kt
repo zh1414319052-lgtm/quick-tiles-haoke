@@ -74,8 +74,8 @@ class FixRotationTileService : WriteSecureSettingsTileService<Int>() {
             val rotation = getString(
                     when (getRotation()) {
                         PORTRAIT -> R.string.zero_degrees
-                        PORTRAIT_REVERSED -> R.string.ninety_degrees
-                        LANDSCAPE -> R.string.onehundredeighty_degrees
+                        LANDSCAPE -> R.string.ninety_degrees
+                        PORTRAIT_REVERSED -> R.string.onehundredeighty_degrees
                         LANDSCAPE_REVERSED -> R.string.twohundredseventy_degrees
                         else -> R.string.zero_degrees
                     }

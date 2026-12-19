@@ -1,5 +1,4 @@
 <resources>
-    <!-- Reply Preference -->
     <string-array name="keep_screen_on_customize">
         <item>0</item>
         <item>1</item>
@@ -12,5 +11,78 @@
         <item>@string/pref_keep_screen_on_mode_usb_port</item>
         <item>@string/pref_keep_screen_on_mode_wireless</item>
         <item>@string/pref_keep_screen_on_mode_any</item>
+    </string-array>
+
+    <string-array name="screen_timeout_values">
+        <item>15000</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>120000</item>
+        <item>300000</item>
+        <item>600000</item>
+        <item>1800000</item>
+        <item>2147483647</item>
+    </string-array>
+
+    <string-array name="screen_timeout_defaults">
+        <item>15000</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>120000</item>
+        <item>300000</item>
+        <item>600000</item>
+        <item>1800000</item>
+        <item>2147483647</item>
+    </string-array>
+
+    <string-array name="screen_timeout_entries">
+        <item>@string/timeout_15s</item>
+        <item>@string/timeout_30s</item>
+        <item>@string/timeout_1m</item>
+        <item>@string/timeout_2m</item>
+        <item>@string/timeout_5m</item>
+        <item>@string/timeout_10m</item>
+        <item>@string/timeout_30m</item>
+        <item>@string/infinite</item>
+    </string-array>
+
+    <string-array name="brightness_values">
+        <item>0</item>
+        <item>64</item>
+        <item>128</item>
+        <item>192</item>
+        <item>255</item>
+    </string-array>
+
+    <string-array name="brightness_defaults">
+        <item>0</item>
+        <item>64</item>
+        <item>128</item>
+        <item>192</item>
+        <item>255</item>
+    </string-array>
+
+    <string-array name="brightness_entries">
+        <item>@string/brightness_min</item>
+        <item>@string/brightness_25</item>
+        <item>@string/brightness_50</item>
+        <item>@string/brightness_75</item>
+        <item>@string/brightness_max</item>
+    </string-array>
+
+    <string-array name="screenshot_delay_values">
+        <item>0</item>
+        <item>250</item>
+        <item>400</item>
+        <item>700</item>
+        <item>1000</item>
+    </string-array>
+
+    <string-array name="screenshot_delay_entries">
+        <item>@string/screenshot_delay_0</item>
+        <item>@string/screenshot_delay_250</item>
+        <item>@string/screenshot_delay_400</item>
+        <item>@string/screenshot_delay_700</item>
+        <item>@string/screenshot_delay_1000</item>
     </string-array>
 </resources>

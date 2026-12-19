@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer bottom bright lip + top recessed rim -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="23dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/trough_stroke_top"
+                android:endColor="@color/trough_stroke_bot" />
+        </shape>
+    </item>
+    <!-- Inner recessed trough gradient (darker top, brighter bottom) -->
+    <item android:bottom="1.4dp" android:left="1.2dp" android:right="1.2dp" android:top="1.6dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="21.6dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/trough_top"
+                android:centerColor="@color/trough_mid"
+                android:endColor="@color/trough_bot" />
+        </shape>
+    </item>
+</layer-list>

@@ -12,6 +12,7 @@ public class PlayPauseTileService extends BaseTileService {
     public void onClick() {
         //https://stackoverflow.com/questions/20856706/how-to-control-currently-playing-music-player-in-android/30730295#30730295
         AudioManager am = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
+        if (am == null) return;
         KeyEvent downEvent = new KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE);
         am.dispatchMediaKeyEvent(downEvent);
 
