@@ -33,6 +33,7 @@ class TileCatalogTest {
         val customApps = TileCatalog.allTiles.filter { it.companion == TileCatalog.CompanionKind.CUSTOM_APP }
         assertEquals(10, customApps.size)
         assertTrue(customApps.all { !it.customAppPrefKey.isNullOrBlank() })
+        assertEquals((1..10).toSet(), customApps.map { it.customAppSlot }.toSet())
 
         val counters = TileCatalog.allTiles.filter { it.companion == TileCatalog.CompanionKind.COUNTER }
         assertEquals(setOf(1, 2, 3), counters.map { it.counterSlot }.toSet())

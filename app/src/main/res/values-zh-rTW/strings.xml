@@ -304,4 +304,5 @@
     <string name="update_incompatible">发现新版本（%s），但不兼容当前设备。</string>
     <string name="update_check_failed">检查更新失败（%s），请稍后重试。</string>
     <string name="error_open_browser">未找到可打开链接的浏览器应用。</string>
+    <string name="custom_app_numbered">自定义应用 %d</string>
 </resources>

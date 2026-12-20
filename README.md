@@ -8,12 +8,12 @@
 ## 下载与源码 / Download & Source
 
 - **安装包下载页面 / Installer Download Page**：[https://www.haoke.org/software/eb39dc102faaad1c](https://www.haoke.org/software/eb39dc102faaad1c)（本 GitHub 仓库仅提供对应开源源码，不附带 APK 安装包）
-- **对应源码仓库 / Corresponding Source**：[https://github.com/zh1414319052-lgtm/quick-tiles-haoke](https://github.com/zh1414319052-lgtm/quick-tiles-haoke)（分支 `haoke-opt`，标签 `1.8-haoke.3`）
-- **当前版本 / Current Version**：`1.8-haoke.3`（`versionCode = 21`，`applicationId = com.asdoi.quicktiles.haoke`，`minSdk 24` / `targetSdk 35`）
+- **对应源码仓库 / Corresponding Source**：[https://github.com/zh1414319052-lgtm/quick-tiles-haoke](https://github.com/zh1414319052-lgtm/quick-tiles-haoke)（分支 `haoke-opt`，标签 `1.8-haoke.4`）
+- **当前版本 / Current Version**：`1.8-haoke.4`（`versionCode = 22`，`applicationId = com.asdoi.quicktiles.haoke`，`minSdk 24` / `targetSdk 35`）
 - **正式安装包校验 / Release APK Integrity**：
-  - 文件名：`快捷设置磁贴_1.8-haoke.3_Android_正式版.apk`
+  - 文件名：`快捷设置磁贴_1.8-haoke.4_Android_正式版.apk`
   - 文件大小：`6,494,379` 字节（约 `6.19 MB`）
-  - SHA-256：`8a3c312116041c0846eb74e369cc9dfaa724d3e3b64a0ab0020799055a83b95b`
+  - SHA-256：`401ecb7d3e1bb26ece41f0905ab05877519531695ea426f9c31c98e7facff05c`
   - 签名证书 SHA-256：`3781fdc52abda7399ca43f30c8a110d6b14c61f0a3b65aab123c4e1dfa586fc3`（RSA-4096，APK Signature Scheme v1/v2/v3）
 
 ---
@@ -23,7 +23,8 @@
 ### 1. 风格 A（2.5D）全新界面与自适应图标
 - 重新设计并还原 **2.5D 柔光微立体瓷片/键帽视觉体系**（浅色/深色双主题适配、两列磁贴键帽网格、固定顶栏与搜索槽、筛选胶囊、Shizuku 状态铭牌、工具中心弹窗、计数器弹窗及轻量按压反馈/横幅动画，遵循系统“减少动态效果”偏好）。
 - 全新同风格 **2.5D 自适应应用图标**（`mdpi`–`xxxhdpi` + Android 13 单色图标层 `<monochrome>`）。
-- 完整简体中文 / 英文双语（262 项可翻译字符串在 `values/`、`values-en/` 及全部 8 个 `values-zh*` 目录保持一致，严格按系统首选语言列表第一项切换）。
+- 完整简体中文 / 英文双语（263 项可翻译字符串在 `values/`、`values-en/` 及全部 8 个 `values-zh*` 目录保持一致，严格按系统首选语言列表第一项切换）。
+- `1.8-haoke.4` 真机细节打磨：微调两列 2.5D 磁贴内边距与 `13.5sp` 标题字号，消除 `392.7dp` 宽度下 `充电时保持亮屏` 省略号；未配置的自定义应用槽位 1–10 显示明确编号（`自定义应用 1` ~ `10` / `Custom App 1` ~ `10`）。
 
 ### 2. 68 个快捷设置磁贴与 10 项实用增强
 - **长按磁贴直达设置 + “仅看已启用”筛选**：`SettingsActivity` 响应 `QS_TILE_PREFERENCES`，顶栏支持一键筛选已启用磁贴。
@@ -60,8 +61,7 @@
 - `testReleaseUnitTest`：**11/11 通过**
 - `lintRelease`：**0 错误**（104 项非阻塞警告）
 - 正式签名与包体审计：v1/v2/v3 签名验证通过；APK 1,075 条目扫描 0 敏感文件/私钥/本地路径泄漏
-- 视觉基线审计：Workbench v2 风格 A（2.5D）对比基准图 `combinedScore = 83.22`、`colorSimilarity = 88.69`
-- 真机安装、动态交互、Shizuku/悬浮窗/SAF 实测与流畅度采样：**`NOT TESTED`**（当前本机无已连接的 USB 物理安卓设备，未启动模拟器替代）
+- 视觉与真机核验：Xiaomi Redmi K30 Pro（Android 12 / API 31，`1080×2400`，`440 dpi`）已实测安装与 `21 → 22` 覆盖升级、浅深色界面、`充电时保持亮屏` 无省略号、`自定义应用 1–10` 编号、长标题、2.5D 桌面图标与实时 Ed25519 `CHANNEL_NOT_READY` 检查（0 崩溃、0 ANR）；Workbench v2 概念图审计 `combinedScore = 83.22`、`colorSimilarity = 88.69`。Shizuku 实际授权、悬浮窗遮罩、截屏自动收起、SAF 动态读写及 Android 13+ 系统添加弹窗仍待对应条件补测。
 
 ---
 

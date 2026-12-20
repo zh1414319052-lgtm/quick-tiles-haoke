@@ -305,4 +305,5 @@
     <string name="update_incompatible">A newer version exists (%s), but it is incompatible with this device.</string>
     <string name="update_check_failed">Update check failed (%s). Please try again later.</string>
     <string name="error_open_browser">No browser app found to open this link.</string>
+    <string name="custom_app_numbered">Custom App %d</string>
 </resources>

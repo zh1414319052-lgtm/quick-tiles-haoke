@@ -9,6 +9,6 @@
     <dimen name="qt_search_height">46dp</dimen>
     <dimen name="qt_chip_height">34dp</dimen>
     <dimen name="qt_header_title_sp">20sp</dimen>
-    <dimen name="qt_tile_title_sp">14sp</dimen>
+    <dimen name="qt_tile_title_sp">13.5sp</dimen>
     <dimen name="qt_tile_sub_sp">11.2sp</dimen>
 </resources>

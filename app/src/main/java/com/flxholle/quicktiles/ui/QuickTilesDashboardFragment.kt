@@ -459,6 +459,9 @@ class QuickTilesDashboardFragment : Fragment(), TileGridAdapter.Listener {
             if (!savedPkg.isNullOrEmpty() && !savedLabel.isNullOrEmpty()) {
                 return savedLabel
             }
+            if (entry.customAppSlot > 0) {
+                return getString(R.string.custom_app_numbered, entry.customAppSlot)
+            }
         }
         return getString(entry.titleRes)
     }
